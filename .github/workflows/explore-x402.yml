@@ -1,0 +1,31 @@
+name: Explore Radar for x402
+
+# One-off exploration on the explore/x402 branch only. Never deploys.
+on:
+  push:
+    branches: [explore/x402]
+    paths: [explore/x402_radar.py, .github/workflows/explore-x402.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  explore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Query Radar
+        env:
+          CF_RADAR_TOKEN: ${{ secrets.CF_RADAR_TOKEN }}
+        run: python3 explore/x402_radar.py
+      - name: Commit results to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add explore/out
+          git commit -m "Radar x402 exploration results" || echo "nothing to commit"
+          git push
