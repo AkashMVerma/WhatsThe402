@@ -1,0 +1,368 @@
+{
+ "path": "agent_readiness/summary/CHECK",
+ "params": {},
+ "status": 200,
+ "body": {
+  "success": true,
+  "errors": [],
+  "result": {
+   "summary_0": {
+    "robotsTxt": "101132",
+    "sitemap": "84746",
+    "linkHeaders": "11298",
+    "dnsAid": "550",
+    "markdownNegotiation": "6099",
+    "searchForAgents": "421",
+    "robotsTxtAiRules": "98500",
+    "contentSignals": "11198",
+    "webBotAuth": "140",
+    "apiCatalog": "1244",
+    "oauthDiscovery": "9211",
+    "oauthProtectedResource": "5275",
+    "authMd": "133",
+    "mcpServerCard": "1148",
+    "a2aAgentCard": "123",
+    "agentSkills": "893",
+    "webMcp": "2208",
+    "ard": "619",
+    "personalAgentProtocol": "75",
+    "x402": "8",
+    "mpp": "20",
+    "ucp": "5832",
+    "acp": "32",
+    "ap2": "5"
+   },
+   "meta": {
+    "date": "2026-12-07",
+    "totalDomains": 161068,
+    "successfulDomains": 116637,
+    "normalization": "RAW_VALUES",
+    "lastUpdated": "2026-12-07",
+    "units": [
+     {
+      "name": "*",
+      "value": "domains"
+     }
+    ],
+    "domainCategories": [
+     {
+      "name": "Technology",
+      "value": 44351
+     },
+     {
+      "name": "Entertainment",
+      "value": 25419
+     },
+     {
+      "name": "Business & Economy",
+      "value": 24181
+     },
+     {
+      "name": "Shopping & Auctions",
+      "value": 22315
+     },
+     {
+      "name": "Ecommerce",
+      "value": 19393
+     },
+     {
+      "name": "Business",
+      "value": 19227
+     },
+     {
+      "name": "Education",
+      "value": 18402
+     },
+     {
+      "name": "Society & Lifestyle",
+      "value": 15436
+     },
+     {
+      "name": "Vehicles",
+      "value": 9776
+     },
+     {
+      "name": "Internet Communication",
+      "value": 8294
+     },
+     {
+      "name": "News & Media",
+      "value": 7319
+     },
+     {
+      "name": "Travel",
+      "value": 6984
+     },
+     {
+      "name": "Sports",
+      "value": 6598
+     },
+     {
+      "name": "Gaming",
+      "value": 4546
+     },
+     {
+      "name": "Forums",
+      "value": 4515
+     },
+     {
+      "name": "Information Technology",
+      "value": 4104
+     },
+     {
+      "name": "Politics",
+      "value": 4049
+     },
+     {
+      "name": "Real Estate",
+      "value": 3974
+     },
+     {
+      "name": "Fashion",
+      "value": 3891
+     },
+     {
+      "name": "Health & Fitness",
+      "value": 3846
+     },
+     {
+      "name": "Health",
+      "value": 3846
+     },
+     {
+      "name": "Clothing",
+      "value": 3090
+     },
+     {
+      "name": "Educational Institutions",
+      "value": 2987
+     },
+     {
+      "name": "Job Search & Careers",
+      "value": 2752
+     },
+     {
+      "name": "Video Streaming",
+      "value": 2679
+     },
+     {
+      "name": "Shareware/Freeware",
+      "value": 2600
+     },
+     {
+      "name": "Personal Blogs",
+      "value": 2420
+     },
+     {
+      "name": "Hobbies & Interests",
+      "value": 2368
+     },
+     {
+      "name": "Economy & Finance",
+      "value": 2151
+     },
+     {
+      "name": "Reference",
+      "value": 1870
+     },
+     {
+      "name": "Government & Politics",
+      "value": 1844
+     },
+     {
+      "name": "Personal Finance",
+      "value": 1815
+     },
+     {
+      "name": "Music",
+      "value": 1667
+     },
+     {
+      "name": "Food & Drink",
+      "value": 1586
+     },
+     {
+      "name": "Shopping",
+      "value": 1401
+     },
+     {
+      "name": "Trackers/Analytics",
+      "value": 1280
+     },
+     {
+      "name": "Ads",
+      "value": 1280
+     },
+     {
+      "name": "Government/Legal",
+      "value": 1236
+     },
+     {
+      "name": "Magazines",
+      "value": 1162
+     },
+     {
+      "name": "Home & Garden",
+      "value": 1136
+     },
+     {
+      "name": "Information Security",
+      "value": 1131
+     },
+     {
+      "name": "Auctions & Marketplaces",
+      "value": 1063
+     },
+     {
+      "name": "Photography",
+      "value": 1033
+     },
+     {
+      "name": "Safe for Kids",
+      "value": 1014
+     },
+     {
+      "name": "Audio Streaming",
+      "value": 1009
+     },
+     {
+      "name": "Television",
+      "value": 945
+     },
+     {
+      "name": "Movies",
+      "value": 939
+     },
+     {
+      "name": "Religion & Spirituality",
+      "value": 880
+     },
+     {
+      "name": "Religion",
+      "value": 880
+     },
+     {
+      "name": "Arts",
+      "value": 837
+     },
+     {
+      "name": "Artificial Intelligence",
+      "value": 763
+     },
+     {
+      "name": "Brokerage & Investing",
+      "value": 741
+     },
+     {
+      "name": "Pets",
+      "value": 622
+     },
+     {
+      "name": "Charity and Non-profit",
+      "value": 608
+     },
+     {
+      "name": "Weather",
+      "value": 560
+     },
+     {
+      "name": "Coupons",
+      "value": 458
+     },
+     {
+      "name": "Science",
+      "value": 383
+     },
+     {
+      "name": "Cartoons & Anime",
+      "value": 351
+     },
+     {
+      "name": "Parenting",
+      "value": 345
+     },
+     {
+      "name": "Comic Books",
+      "value": 323
+     },
+     {
+      "name": "Dating & Relationships",
+      "value": 305
+     },
+     {
+      "name": "Lifestyle",
+      "value": 252
+     },
+     {
+      "name": "Cryptocurrency",
+      "value": 247
+     },
+     {
+      "name": "Social Networks",
+      "value": 246
+     },
+     {
+      "name": "Internet Phone & VOIP",
+      "value": 180
+     },
+     {
+      "name": "Lingerie & Bikini",
+      "value": 177
+     },
+     {
+      "name": "Military",
+      "value": 173
+     },
+     {
+      "name": "Military & Weapons",
+      "value": 173
+     },
+     {
+      "name": "Translator",
+      "value": 152
+     },
+     {
+      "name": "Arts & Crafts",
+      "value": 141
+     },
+     {
+      "name": "Astrology",
+      "value": 119
+     },
+     {
+      "name": "Humor",
+      "value": 77
+     },
+     {
+      "name": "Swimsuits",
+      "value": 69
+     },
+     {
+      "name": "Space & Astronomy",
+      "value": 64
+     },
+     {
+      "name": "Fine Art",
+      "value": 61
+     },
+     {
+      "name": "Professional Networking",
+      "value": 55
+     },
+     {
+      "name": "News",
+      "value": 54
+     },
+     {
+      "name": "Messaging",
+      "value": 48
+     },
+     {
+      "name": "Jewelry",
+      "value": 1
+     }
+    ]
+   }
+  }
+ }
+}

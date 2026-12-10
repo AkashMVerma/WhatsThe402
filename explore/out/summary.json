@@ -1,0 +1,6334 @@
+{
+ "ranAt": "2026-12-10T10:15:19.816412Z",
+ "ytd": {
+  "dateStart": "2026-01-01T00:00:00Z",
+  "dateEnd": "2026-12-10T00:00:00Z"
+ },
+ "lastMonth": {
+  "dateStart": "2026-11-01T00:00:00Z",
+  "dateEnd": "2026-12-01T00:00:00Z"
+ },
+ "ar_invalid_dimension_error": [
+  {
+   "code": 2001,
+   "message": "Invalid option: expected one of \"check\"|\"\"",
+   "path": [
+    "params",
+    "dimension"
+   ]
+  }
+ ],
+ "ar_valid_dimensions": [
+  "CHECK"
+ ],
+ "ar_latest": {
+  "CHECK": {
+   "meta": {
+    "date": "2026-12-07",
+    "totalDomains": 161068,
+    "successfulDomains": 116637,
+    "normalization": "RAW_VALUES",
+    "lastUpdated": "2026-12-07",
+    "units": [
+     {
+      "name": "*",
+      "value": "domains"
+     }
+    ],
+    "domainCategories": [
+     {
+      "name": "Technology",
+      "value": 44351
+     },
+     {
+      "name": "Entertainment",
+      "value": 25419
+     },
+     {
+      "name": "Business & Economy",
+      "value": 24181
+     },
+     {
+      "name": "Shopping & Auctions",
+      "value": 22315
+     },
+     {
+      "name": "Ecommerce",
+      "value": 19393
+     },
+     {
+      "name": "Business",
+      "value": 19227
+     },
+     {
+      "name": "Education",
+      "value": 18402
+     },
+     {
+      "name": "Society & Lifestyle",
+      "value": 15436
+     },
+     {
+      "name": "Vehicles",
+      "value": 9776
+     },
+     {
+      "name": "Internet Communication",
+      "value": 8294
+     },
+     {
+      "name": "News & Media",
+      "value": 7319
+     },
+     {
+      "name": "Travel",
+      "value": 6984
+     },
+     {
+      "name": "Sports",
+      "value": 6598
+     },
+     {
+      "name": "Gaming",
+      "value": 4546
+     },
+     {
+      "name": "Forums",
+      "value": 4515
+     },
+     {
+      "name": "Information Technology",
+      "value": 4104
+     },
+     {
+      "name": "Politics",
+      "value": 4049
+     },
+     {
+      "name": "Real Estate",
+      "value": 3974
+     },
+     {
+      "name": "Fashion",
+      "value": 3891
+     },
+     {
+      "name": "Health & Fitness",
+      "value": 3846
+     },
+     {
+      "name": "Health",
+      "value": 3846
+     },
+     {
+      "name": "Clothing",
+      "value": 3090
+     },
+     {
+      "name": "Educational Institutions",
+      "value": 2987
+     },
+     {
+      "name": "Job Search & Careers",
+      "value": 2752
+     },
+     {
+      "name": "Video Streaming",
+      "value": 2679
+     },
+     {
+      "name": "Shareware/Freeware",
+      "value": 2600
+     },
+     {
+      "name": "Personal Blogs",
+      "value": 2420
+     },
+     {
+      "name": "Hobbies & Interests",
+      "value": 2368
+     },
+     {
+      "name": "Economy & Finance",
+      "value": 2151
+     },
+     {
+      "name": "Reference",
+      "value": 1870
+     },
+     {
+      "name": "Government & Politics",
+      "value": 1844
+     },
+     {
+      "name": "Personal Finance",
+      "value": 1815
+     },
+     {
+      "name": "Music",
+      "value": 1667
+     },
+     {
+      "name": "Food & Drink",
+      "value": 1586
+     },
+     {
+      "name": "Shopping",
+      "value": 1401
+     },
+     {
+      "name": "Trackers/Analytics",
+      "value": 1280
+     },
+     {
+      "name": "Ads",
+      "value": 1280
+     },
+     {
+      "name": "Government/Legal",
+      "value": 1236
+     },
+     {
+      "name": "Magazines",
+      "value": 1162
+     },
+     {
+      "name": "Home & Garden",
+      "value": 1136
+     },
+     {
+      "name": "Information Security",
+      "value": 1131
+     },
+     {
+      "name": "Auctions & Marketplaces",
+      "value": 1063
+     },
+     {
+      "name": "Photography",
+      "value": 1033
+     },
+     {
+      "name": "Safe for Kids",
+      "value": 1014
+     },
+     {
+      "name": "Audio Streaming",
+      "value": 1009
+     },
+     {
+      "name": "Television",
+      "value": 945
+     },
+     {
+      "name": "Movies",
+      "value": 939
+     },
+     {
+      "name": "Religion & Spirituality",
+      "value": 880
+     },
+     {
+      "name": "Religion",
+      "value": 880
+     },
+     {
+      "name": "Arts",
+      "value": 837
+     },
+     {
+      "name": "Artificial Intelligence",
+      "value": 763
+     },
+     {
+      "name": "Brokerage & Investing",
+      "value": 741
+     },
+     {
+      "name": "Pets",
+      "value": 622
+     },
+     {
+      "name": "Charity and Non-profit",
+      "value": 608
+     },
+     {
+      "name": "Weather",
+      "value": 560
+     },
+     {
+      "name": "Coupons",
+      "value": 458
+     },
+     {
+      "name": "Science",
+      "value": 383
+     },
+     {
+      "name": "Cartoons & Anime",
+      "value": 351
+     },
+     {
+      "name": "Parenting",
+      "value": 345
+     },
+     {
+      "name": "Comic Books",
+      "value": 323
+     },
+     {
+      "name": "Dating & Relationships",
+      "value": 305
+     },
+     {
+      "name": "Lifestyle",
+      "value": 252
+     },
+     {
+      "name": "Cryptocurrency",
+      "value": 247
+     },
+     {
+      "name": "Social Networks",
+      "value": 246
+     },
+     {
+      "name": "Internet Phone & VOIP",
+      "value": 180
+     },
+     {
+      "name": "Lingerie & Bikini",
+      "value": 177
+     },
+     {
+      "name": "Military",
+      "value": 173
+     },
+     {
+      "name": "Military & Weapons",
+      "value": 173
+     },
+     {
+      "name": "Translator",
+      "value": 152
+     },
+     {
+      "name": "Arts & Crafts",
+      "value": 141
+     },
+     {
+      "name": "Astrology",
+      "value": 119
+     },
+     {
+      "name": "Humor",
+      "value": 77
+     },
+     {
+      "name": "Swimsuits",
+      "value": 69
+     },
+     {
+      "name": "Space & Astronomy",
+      "value": 64
+     },
+     {
+      "name": "Fine Art",
+      "value": 61
+     },
+     {
+      "name": "Professional Networking",
+      "value": 55
+     },
+     {
+      "name": "News",
+      "value": 54
+     },
+     {
+      "name": "Messaging",
+      "value": 48
+     },
+     {
+      "name": "Jewelry",
+      "value": 1
+     }
+    ]
+   },
+   "summary": {
+    "robotsTxt": "101132",
+    "sitemap": "84746",
+    "linkHeaders": "11298",
+    "dnsAid": "550",
+    "markdownNegotiation": "6099",
+    "searchForAgents": "421",
+    "robotsTxtAiRules": "98500",
+    "contentSignals": "11198",
+    "webBotAuth": "140",
+    "apiCatalog": "1244",
+    "oauthDiscovery": "9211",
+    "oauthProtectedResource": "5275",
+    "authMd": "133",
+    "mcpServerCard": "1148",
+    "a2aAgentCard": "123",
+    "agentSkills": "893",
+    "webMcp": "2208",
+    "ard": "619",
+    "personalAgentProtocol": "75",
+    "x402": "8",
+    "mpp": "20",
+    "ucp": "5832",
+    "acp": "32",
+    "ap2": "5"
+   }
+  }
+ },
+ "ar_weekly": {
+  "CHECK": {
+   "2026-04-13": {
+    "scanDate": "2026-04-13",
+    "successfulDomains": 108774,
+    "summary": {
+     "robotsTxt": "84454",
+     "sitemap": "67653",
+     "linkHeaders": "9427",
+     "markdownNegotiation": "5050",
+     "robotsTxtAiRules": "17530",
+     "contentSignals": "4431",
+     "webBotAuth": "10",
+     "apiCatalog": "1",
+     "oauthDiscovery": "5566",
+     "oauthProtectedResource": "42",
+     "mcpServerCard": "10",
+     "a2aAgentCard": "0",
+     "agentSkills": "16",
+     "ucp": "4926",
+     "x402": "0",
+     "ap2": "0"
+    }
+   },
+   "2026-04-20": {
+    "scanDate": "2026-04-20",
+    "successfulDomains": 109106,
+    "summary": {
+     "robotsTxt": "85082",
+     "sitemap": "68242",
+     "linkHeaders": "9737",
+     "markdownNegotiation": "5745",
+     "robotsTxtAiRules": "17780",
+     "contentSignals": "4934",
+     "webBotAuth": "12",
+     "apiCatalog": "25",
+     "oauthDiscovery": "5866",
+     "oauthProtectedResource": "48",
+     "mcpServerCard": "21",
+     "a2aAgentCard": "0",
+     "agentSkills": "14",
+     "ucp": "5091",
+     "x402": "0",
+     "ap2": "0"
+    }
+   },
+   "2026-04-27": {
+    "scanDate": "2026-04-27",
+    "successfulDomains": 110686,
+    "summary": {
+     "robotsTxt": "86907",
+     "sitemap": "69821",
+     "linkHeaders": "10049",
+     "markdownNegotiation": "6509",
+     "robotsTxtAiRules": "18040",
+     "contentSignals": "4885",
+     "webBotAuth": "15",
+     "apiCatalog": "83",
+     "oauthDiscovery": "6473",
+     "oauthProtectedResource": "57",
+     "mcpServerCard": "51",
+     "a2aAgentCard": "5",
+     "agentSkills": "15",
+     "ucp": "5654",
+     "x402": "0",
+     "ap2": "0"
+    }
+   },
+   "2026-05-04": {
+    "scanDate": "2026-05-04",
+    "successfulDomains": 109415,
+    "summary": {
+     "robotsTxt": "85723",
+     "sitemap": "68576",
+     "linkHeaders": "9823",
+     "markdownNegotiation": "6612",
+     "robotsTxtAiRules": "18063",
+     "contentSignals": "4958",
+     "webBotAuth": "15",
+     "apiCatalog": "103",
+     "oauthDiscovery": "6461",
+     "oauthProtectedResource": "68",
+     "mcpServerCard": "67",
+     "a2aAgentCard": "5",
+     "agentSkills": "14",
+     "ucp": "5704",
+     "x402": "0",
+     "ap2": "0"
+    }
+   },
+   "2026-05-11": {
+    "scanDate": "2026-05-11",
+    "successfulDomains": 108595,
+    "summary": {
+     "robotsTxt": "89438",
+     "sitemap": "73660",
+     "linkHeaders": "9667",
+     "markdownNegotiation": "6107",
+     "robotsTxtAiRules": "85589",
+     "contentSignals": "5133",
+     "webBotAuth": "21",
+     "apiCatalog": "150",
+     "oauthDiscovery": "5979",
+     "oauthProtectedResource": "116",
+     "mcpServerCard": "106",
+     "a2aAgentCard": "8",
+     "agentSkills": "122",
+     "x402": "1",
+     "mpp": "1",
+     "ucp": "5253",
+     "acp": "2",
+     "ap2": "0"
+    }
+   },
+   "2026-05-18": {
+    "scanDate": "2026-05-18",
+    "successfulDomains": 111076,
+    "summary": {
+     "robotsTxt": "91695",
+     "sitemap": "75881",
+     "linkHeaders": "10622",
+     "markdownNegotiation": "5900",
+     "robotsTxtAiRules": "87710",
+     "contentSignals": "5270",
+     "webBotAuth": "24",
+     "apiCatalog": "171",
+     "oauthDiscovery": "5735",
+     "oauthProtectedResource": "128",
+     "mcpServerCard": "127",
+     "a2aAgentCard": "9",
+     "agentSkills": "140",
+     "x402": "1",
+     "mpp": "2",
+     "ucp": "4930",
+     "acp": "4",
+     "ap2": "0"
+    }
+   },
+   "2026-05-25": {
+    "scanDate": "2026-05-25",
+    "successfulDomains": 112759,
+    "summary": {
+     "robotsTxt": "93012",
+     "sitemap": "76148",
+     "linkHeaders": "10975",
+     "markdownNegotiation": "5352",
+     "robotsTxtAiRules": "88879",
+     "contentSignals": "5921",
+     "webBotAuth": "23",
+     "apiCatalog": "206",
+     "oauthDiscovery": "5137",
+     "oauthProtectedResource": "168",
+     "mcpServerCard": "148",
+     "a2aAgentCard": "12",
+     "agentSkills": "174",
+     "x402": "2",
+     "mpp": "3",
+     "ucp": "4330",
+     "acp": "4",
+     "ap2": "0"
+    }
+   },
+   "2026-06-01": {
+    "scanDate": "2026-06-01",
+    "successfulDomains": 110555,
+    "summary": {
+     "robotsTxt": "90635",
+     "sitemap": "74782",
+     "linkHeaders": "10428",
+     "markdownNegotiation": "5663",
+     "robotsTxtAiRules": "86552",
+     "contentSignals": "5631",
+     "webBotAuth": "30",
+     "apiCatalog": "209",
+     "oauthDiscovery": "5470",
+     "oauthProtectedResource": "179",
+     "mcpServerCard": "154",
+     "a2aAgentCard": "12",
+     "agentSkills": "176",
+     "x402": "2",
+     "mpp": "4",
+     "ucp": "4636",
+     "acp": "5",
+     "ap2": "0"
+    }
+   },
+   "2026-06-08": {
+    "scanDate": "2026-06-08",
+    "successfulDomains": 110090,
+    "summary": {
+     "robotsTxt": "91571",
+     "sitemap": "76055",
+     "linkHeaders": "10491",
+     "markdownNegotiation": "7497",
+     "robotsTxtAiRules": "87809",
+     "contentSignals": "6003",
+     "webBotAuth": "33",
+     "apiCatalog": "241",
+     "oauthDiscovery": "7210",
+     "oauthProtectedResource": "184",
+     "mcpServerCard": "183",
+     "a2aAgentCard": "23",
+     "agentSkills": "203",
+     "x402": "4",
+     "mpp": "6",
+     "ucp": "6407",
+     "acp": "6",
+     "ap2": "1"
+    }
+   },
+   "2026-06-15": {
+    "scanDate": "2026-06-15",
+    "successfulDomains": 107538,
+    "summary": {
+     "robotsTxt": "89240",
+     "sitemap": "73809",
+     "linkHeaders": "10123",
+     "markdownNegotiation": "7833",
+     "robotsTxtAiRules": "85622",
+     "contentSignals": "6553",
+     "webBotAuth": "40",
+     "apiCatalog": "257",
+     "oauthDiscovery": "7258",
+     "oauthProtectedResource": "198",
+     "mcpServerCard": "197",
+     "a2aAgentCard": "24",
+     "agentSkills": "220",
+     "x402": "3",
+     "mpp": "3",
+     "ucp": "6459",
+     "acp": "9",
+     "ap2": "1"
+    }
+   },
+   "2026-06-22": {
+    "scanDate": "2026-06-22",
+    "successfulDomains": 110106,
+    "summary": {
+     "robotsTxt": "92007",
+     "sitemap": "76339",
+     "linkHeaders": "10138",
+     "markdownNegotiation": "8665",
+     "robotsTxtAiRules": "88319",
+     "contentSignals": "6579",
+     "webBotAuth": "38",
+     "apiCatalog": "263",
+     "oauthDiscovery": "8136",
+     "oauthProtectedResource": "7031",
+     "mcpServerCard": "202",
+     "a2aAgentCard": "24",
+     "agentSkills": "225",
+     "x402": "2",
+     "mpp": "4",
+     "ucp": "7299",
+     "acp": "11",
+     "ap2": "0"
+    }
+   },
+   "2026-06-29": {
+    "scanDate": "2026-06-29",
+    "successfulDomains": 110681,
+    "summary": {
+     "robotsTxt": "93158",
+     "sitemap": "77094",
+     "linkHeaders": "9989",
+     "markdownNegotiation": "9502",
+     "robotsTxtAiRules": "89235",
+     "contentSignals": "6966",
+     "webBotAuth": "39",
+     "apiCatalog": "300",
+     "oauthDiscovery": "8743",
+     "oauthProtectedResource": "7639",
+     "mcpServerCard": "225",
+     "a2aAgentCard": "27",
+     "agentSkills": "242",
+     "x402": "2",
+     "mpp": "3",
+     "ucp": "7915",
+     "acp": "8",
+     "ap2": "0"
+    }
+   },
+   "2026-07-06": {
+    "scanDate": "2026-07-06",
+    "successfulDomains": 109494,
+    "summary": {
+     "robotsTxt": "92067",
+     "sitemap": "76017",
+     "linkHeaders": "9890",
+     "markdownNegotiation": "9874",
+     "robotsTxtAiRules": "88238",
+     "contentSignals": "7292",
+     "webBotAuth": "43",
+     "apiCatalog": "328",
+     "oauthDiscovery": "8815",
+     "oauthProtectedResource": "7747",
+     "mcpServerCard": "246",
+     "a2aAgentCard": "27",
+     "agentSkills": "265",
+     "x402": "3",
+     "mpp": "7",
+     "ucp": "8099",
+     "acp": "10",
+     "ap2": "1"
+    }
+   },
+   "2026-07-13": {
+    "scanDate": "2026-07-13",
+    "successfulDomains": 107308,
+    "summary": {
+     "robotsTxt": "90072",
+     "sitemap": "74258",
+     "linkHeaders": "10020",
+     "markdownNegotiation": "8971",
+     "robotsTxtAiRules": "86333",
+     "contentSignals": "7250",
+     "webBotAuth": "42",
+     "apiCatalog": "372",
+     "oauthDiscovery": "7637",
+     "oauthProtectedResource": "6633",
+     "mcpServerCard": "260",
+     "a2aAgentCard": "26",
+     "agentSkills": "282",
+     "x402": "3",
+     "mpp": "8",
+     "ucp": "7147",
+     "acp": "7",
+     "ap2": "1"
+    }
+   },
+   "2026-07-20": {
+    "scanDate": "2026-07-20",
+    "successfulDomains": 106231,
+    "summary": {
+     "robotsTxt": "88620",
+     "sitemap": "72908",
+     "linkHeaders": "9628",
+     "markdownNegotiation": "7697",
+     "robotsTxtAiRules": "85205",
+     "contentSignals": "7314",
+     "webBotAuth": "45",
+     "apiCatalog": "395",
+     "oauthDiscovery": "6248",
+     "oauthProtectedResource": "5177",
+     "mcpServerCard": "279",
+     "a2aAgentCard": "25",
+     "agentSkills": "315",
+     "x402": "2",
+     "mpp": "7",
+     "ucp": "5548",
+     "acp": "7",
+     "ap2": "0"
+    }
+   },
+   "2026-07-27": {
+    "scanDate": "2026-07-27",
+    "successfulDomains": 105695,
+    "summary": {
+     "robotsTxt": "87831",
+     "sitemap": "72179",
+     "linkHeaders": "9911",
+     "markdownNegotiation": "7317",
+     "robotsTxtAiRules": "84484",
+     "contentSignals": "7694",
+     "webBotAuth": "53",
+     "apiCatalog": "407",
+     "oauthDiscovery": "5964",
+     "oauthProtectedResource": "4850",
+     "mcpServerCard": "302",
+     "a2aAgentCard": "23",
+     "agentSkills": "314",
+     "x402": "1",
+     "mpp": "6",
+     "ucp": "5138",
+     "acp": "9",
+     "ap2": "0"
+    }
+   },
+   "2026-08-03": {
+    "scanDate": "2026-08-03",
+    "successfulDomains": 109719,
+    "summary": {
+     "robotsTxt": "92048",
+     "sitemap": "75799",
+     "linkHeaders": "10982",
+     "markdownNegotiation": "10045",
+     "robotsTxtAiRules": "88642",
+     "contentSignals": "8999",
+     "webBotAuth": "53",
+     "apiCatalog": "429",
+     "oauthDiscovery": "9013",
+     "oauthProtectedResource": "8025",
+     "mcpServerCard": "318",
+     "a2aAgentCard": "28",
+     "agentSkills": "337",
+     "x402": "2",
+     "mpp": "7",
+     "ucp": "7772",
+     "acp": "9",
+     "ap2": "0"
+    }
+   },
+   "2026-08-10": {
+    "scanDate": "2026-08-10",
+    "successfulDomains": 110049,
+    "summary": {
+     "robotsTxt": "92610",
+     "sitemap": "76325",
+     "linkHeaders": "11120",
+     "markdownNegotiation": "9791",
+     "robotsTxtAiRules": "89224",
+     "contentSignals": "9381",
+     "webBotAuth": "61",
+     "apiCatalog": "494",
+     "oauthDiscovery": "8774",
+     "oauthProtectedResource": "7873",
+     "mcpServerCard": "337",
+     "a2aAgentCard": "32",
+     "agentSkills": "374",
+     "x402": "2",
+     "mpp": "9",
+     "ucp": "7399",
+     "acp": "13",
+     "ap2": "1"
+    }
+   },
+   "2026-08-17": {
+    "scanDate": "2026-08-17",
+    "successfulDomains": 107985,
+    "summary": {
+     "robotsTxt": "90615",
+     "sitemap": "74579",
+     "linkHeaders": "10092",
+     "markdownNegotiation": "11133",
+     "robotsTxtAiRules": "87395",
+     "contentSignals": "8763",
+     "webBotAuth": "57",
+     "apiCatalog": "487",
+     "oauthDiscovery": "10352",
+     "oauthProtectedResource": "9424",
+     "mcpServerCard": "324",
+     "a2aAgentCard": "38",
+     "agentSkills": "381",
+     "x402": "3",
+     "mpp": "6",
+     "ucp": "8788",
+     "acp": "11",
+     "ap2": "2"
+    }
+   },
+   "2026-08-24": {
+    "scanDate": "2026-08-24",
+    "successfulDomains": 111364,
+    "summary": {
+     "robotsTxt": "93681",
+     "sitemap": "76459",
+     "linkHeaders": "10476",
+     "markdownNegotiation": "11507",
+     "robotsTxtAiRules": "90180",
+     "contentSignals": "9031",
+     "webBotAuth": "62",
+     "apiCatalog": "502",
+     "oauthDiscovery": "10747",
+     "oauthProtectedResource": "9903",
+     "mcpServerCard": "358",
+     "a2aAgentCard": "47",
+     "agentSkills": "395",
+     "x402": "6",
+     "mpp": "11",
+     "ucp": "9125",
+     "acp": "15",
+     "ap2": "5"
+    }
+   },
+   "2026-08-31": {
+    "scanDate": "2026-08-31",
+    "successfulDomains": 107002,
+    "summary": {
+     "robotsTxt": "89506",
+     "sitemap": "72517",
+     "linkHeaders": "10208",
+     "markdownNegotiation": "9913",
+     "robotsTxtAiRules": "86013",
+     "contentSignals": "9175",
+     "webBotAuth": "58",
+     "apiCatalog": "494",
+     "oauthDiscovery": "9282",
+     "oauthProtectedResource": "8404",
+     "mcpServerCard": "361",
+     "a2aAgentCard": "46",
+     "agentSkills": "392",
+     "x402": "6",
+     "mpp": "11",
+     "ucp": "7457",
+     "acp": "17",
+     "ap2": "3"
+    }
+   },
+   "2026-09-07": {
+    "scanDate": "2026-09-07",
+    "successfulDomains": 106252,
+    "summary": {
+     "robotsTxt": "88500",
+     "sitemap": "71329",
+     "linkHeaders": "9969",
+     "markdownNegotiation": "7903",
+     "robotsTxtAiRules": "84603",
+     "contentSignals": "8840",
+     "webBotAuth": "64",
+     "apiCatalog": "544",
+     "oauthDiscovery": "7383",
+     "oauthProtectedResource": "6390",
+     "mcpServerCard": "410",
+     "a2aAgentCard": "47",
+     "agentSkills": "439",
+     "x402": "6",
+     "mpp": "12",
+     "ucp": "5375",
+     "acp": "20",
+     "ap2": "4"
+    }
+   },
+   "2026-09-14": {
+    "scanDate": "2026-09-14",
+    "successfulDomains": 106237,
+    "summary": {
+     "robotsTxt": "88824",
+     "sitemap": "71260",
+     "linkHeaders": "9929",
+     "markdownNegotiation": "7434",
+     "robotsTxtAiRules": "85023",
+     "contentSignals": "9055",
+     "webBotAuth": "68",
+     "apiCatalog": "603",
+     "oauthDiscovery": "7371",
+     "oauthProtectedResource": "6323",
+     "mcpServerCard": "432",
+     "a2aAgentCard": "49",
+     "agentSkills": "476",
+     "x402": "5",
+     "mpp": "8",
+     "ucp": "4793",
+     "acp": "16",
+     "ap2": "2"
+    }
+   },
+   "2026-09-21": {
+    "scanDate": "2026-09-21",
+    "successfulDomains": 107155,
+    "summary": {
+     "robotsTxt": "88061",
+     "sitemap": "72673",
+     "linkHeaders": "10289",
+     "markdownNegotiation": "7884",
+     "robotsTxtAiRules": "83929",
+     "contentSignals": "1977",
+     "webBotAuth": "71",
+     "apiCatalog": "623",
+     "oauthDiscovery": "8106",
+     "oauthProtectedResource": "7041",
+     "mcpServerCard": "466",
+     "a2aAgentCard": "58",
+     "agentSkills": "505",
+     "x402": "4",
+     "mpp": "9",
+     "ucp": "5119",
+     "acp": "16",
+     "ap2": "2"
+    }
+   },
+   "2026-09-28": {
+    "scanDate": "2026-09-28",
+    "successfulDomains": 108684,
+    "summary": {
+     "robotsTxt": "89810",
+     "sitemap": "74392",
+     "linkHeaders": "10542",
+     "dnsAid": "790",
+     "markdownNegotiation": "3639",
+     "robotsTxtAiRules": "86149",
+     "contentSignals": "2328",
+     "webBotAuth": "79",
+     "apiCatalog": "625",
+     "oauthDiscovery": "8499",
+     "oauthProtectedResource": "4718",
+     "authMd": "77",
+     "mcpServerCard": "504",
+     "a2aAgentCard": "61",
+     "agentSkills": "524",
+     "webMcp": "4338",
+     "ard": "174",
+     "x402": "6",
+     "mpp": "9",
+     "ucp": "5280",
+     "acp": "19",
+     "ap2": "3"
+    }
+   },
+   "2026-10-05": {
+    "scanDate": "2026-10-05",
+    "successfulDomains": 111711,
+    "summary": {
+     "robotsTxt": "92583",
+     "sitemap": "76558",
+     "linkHeaders": "10850",
+     "dnsAid": "469",
+     "markdownNegotiation": "3714",
+     "robotsTxtAiRules": "89366",
+     "contentSignals": "2463",
+     "webBotAuth": "72",
+     "apiCatalog": "635",
+     "oauthDiscovery": "8925",
+     "oauthProtectedResource": "5100",
+     "authMd": "76",
+     "mcpServerCard": "522",
+     "a2aAgentCard": "66",
+     "agentSkills": "525",
+     "webMcp": "4761",
+     "ard": "176",
+     "x402": "5",
+     "mpp": "10",
+     "ucp": "5688",
+     "acp": "19",
+     "ap2": "3"
+    }
+   },
+   "2026-10-12": {
+    "scanDate": "2026-10-12",
+    "successfulDomains": 109493,
+    "summary": {
+     "robotsTxt": "90723",
+     "sitemap": "75013",
+     "linkHeaders": "10681",
+     "dnsAid": "477",
+     "markdownNegotiation": "3907",
+     "robotsTxtAiRules": "87515",
+     "contentSignals": "2679",
+     "webBotAuth": "85",
+     "apiCatalog": "672",
+     "oauthDiscovery": "7079",
+     "oauthProtectedResource": "3099",
+     "authMd": "83",
+     "mcpServerCard": "554",
+     "a2aAgentCard": "66",
+     "agentSkills": "564",
+     "webMcp": "2853",
+     "ard": "199",
+     "x402": "6",
+     "mpp": "10",
+     "ucp": "3681",
+     "acp": "20",
+     "ap2": "4"
+    }
+   },
+   "2026-10-19": {
+    "scanDate": "2026-10-19",
+    "successfulDomains": 115969,
+    "summary": {
+     "robotsTxt": "97916",
+     "sitemap": "81287",
+     "linkHeaders": "10931",
+     "dnsAid": "496",
+     "markdownNegotiation": "4624",
+     "robotsTxtAiRules": "94726",
+     "contentSignals": "4404",
+     "webBotAuth": "96",
+     "apiCatalog": "736",
+     "oauthDiscovery": "8527",
+     "oauthProtectedResource": "4226",
+     "authMd": "91",
+     "mcpServerCard": "594",
+     "a2aAgentCard": "75",
+     "agentSkills": "619",
+     "webMcp": "3995",
+     "ard": "233",
+     "personalAgentProtocol": "5",
+     "x402": "6",
+     "mpp": "12",
+     "ucp": "4823",
+     "acp": "27",
+     "ap2": "5"
+    }
+   },
+   "2026-10-26": {
+    "scanDate": "2026-10-26",
+    "successfulDomains": 114605,
+    "summary": {
+     "robotsTxt": "96689",
+     "sitemap": "80448",
+     "linkHeaders": "10634",
+     "dnsAid": "490",
+     "markdownNegotiation": "4617",
+     "robotsTxtAiRules": "93643",
+     "contentSignals": "6073",
+     "webBotAuth": "109",
+     "apiCatalog": "780",
+     "oauthDiscovery": "9201",
+     "oauthProtectedResource": "4844",
+     "authMd": "109",
+     "mcpServerCard": "622",
+     "a2aAgentCard": "80",
+     "agentSkills": "641",
+     "webMcp": "1501",
+     "ard": "281",
+     "personalAgentProtocol": "17",
+     "x402": "7",
+     "mpp": "13",
+     "ucp": "5398",
+     "acp": "24",
+     "ap2": "5"
+    }
+   },
+   "2026-11-02": {
+    "scanDate": "2026-11-02",
+    "successfulDomains": 115468,
+    "summary": {
+     "robotsTxt": "98741",
+     "sitemap": "81594",
+     "linkHeaders": "11252",
+     "dnsAid": "827",
+     "markdownNegotiation": "4924",
+     "robotsTxtAiRules": "95630",
+     "contentSignals": "10279",
+     "webBotAuth": "118",
+     "apiCatalog": "852",
+     "oauthDiscovery": "9323",
+     "oauthProtectedResource": "4775",
+     "authMd": "116",
+     "mcpServerCard": "699",
+     "a2aAgentCard": "86",
+     "agentSkills": "687",
+     "webMcp": "1643",
+     "ard": "331",
+     "personalAgentProtocol": "26",
+     "x402": "7",
+     "mpp": "13",
+     "ucp": "5429",
+     "acp": "32",
+     "ap2": "4"
+    }
+   },
+   "2026-11-09": {
+    "scanDate": "2026-11-09",
+    "successfulDomains": 117018,
+    "summary": {
+     "robotsTxt": "100740",
+     "sitemap": "83731",
+     "linkHeaders": "11454",
+     "dnsAid": "833",
+     "markdownNegotiation": "5202",
+     "robotsTxtAiRules": "97717",
+     "contentSignals": "10887",
+     "webBotAuth": "120",
+     "apiCatalog": "921",
+     "oauthDiscovery": "8805",
+     "oauthProtectedResource": "4463",
+     "authMd": "122",
+     "mcpServerCard": "744",
+     "a2aAgentCard": "101",
+     "agentSkills": "751",
+     "webMcp": "1636",
+     "ard": "360",
+     "personalAgentProtocol": "38",
+     "x402": "7",
+     "mpp": "15",
+     "ucp": "5182",
+     "acp": "35",
+     "ap2": "4"
+    }
+   },
+   "2026-11-16": {
+    "scanDate": "2026-11-16",
+    "successfulDomains": 117800,
+    "summary": {
+     "robotsTxt": "102165",
+     "sitemap": "85550",
+     "linkHeaders": "11280",
+     "dnsAid": "690",
+     "markdownNegotiation": "5408",
+     "robotsTxtAiRules": "99273",
+     "contentSignals": "11021",
+     "webBotAuth": "125",
+     "apiCatalog": "1006",
+     "oauthDiscovery": "10358",
+     "oauthProtectedResource": "6272",
+     "authMd": "140",
+     "mcpServerCard": "832",
+     "a2aAgentCard": "111",
+     "agentSkills": "829",
+     "webMcp": "1903",
+     "ard": "424",
+     "personalAgentProtocol": "53",
+     "x402": "8",
+     "mpp": "15",
+     "ucp": "7011",
+     "acp": "31",
+     "ap2": "3"
+    }
+   },
+   "2026-11-23": {
+    "scanDate": "2026-11-23",
+    "successfulDomains": 114182,
+    "summary": {
+     "robotsTxt": "99053",
+     "sitemap": "83402",
+     "linkHeaders": "10912",
+     "dnsAid": "543",
+     "markdownNegotiation": "5475",
+     "robotsTxtAiRules": "96396",
+     "contentSignals": "10366",
+     "webBotAuth": "129",
+     "apiCatalog": "1077",
+     "oauthDiscovery": "9257",
+     "oauthProtectedResource": "5252",
+     "authMd": "143",
+     "mcpServerCard": "878",
+     "a2aAgentCard": "117",
+     "agentSkills": "836",
+     "webMcp": "1810",
+     "ard": "491",
+     "personalAgentProtocol": "66",
+     "x402": "8",
+     "mpp": "17",
+     "ucp": "5709",
+     "acp": "37",
+     "ap2": "5"
+    }
+   },
+   "2026-11-30": {
+    "scanDate": "2026-11-30",
+    "successfulDomains": 116599,
+    "summary": {
+     "robotsTxt": "101181",
+     "sitemap": "85210",
+     "linkHeaders": "11629",
+     "dnsAid": "562",
+     "markdownNegotiation": "5781",
+     "searchForAgents": "215",
+     "robotsTxtAiRules": "98490",
+     "contentSignals": "11149",
+     "webBotAuth": "133",
+     "apiCatalog": "1150",
+     "oauthDiscovery": "10257",
+     "oauthProtectedResource": "6240",
+     "authMd": "131",
+     "mcpServerCard": "932",
+     "a2aAgentCard": "115",
+     "agentSkills": "856",
+     "webMcp": "2041",
+     "ard": "548",
+     "personalAgentProtocol": "74",
+     "x402": "9",
+     "mpp": "18",
+     "ucp": "6726",
+     "acp": "36",
+     "ap2": "6"
+    }
+   },
+   "2026-12-07": {
+    "scanDate": "2026-12-07",
+    "successfulDomains": 116637,
+    "summary": {
+     "robotsTxt": "101132",
+     "sitemap": "84746",
+     "linkHeaders": "11298",
+     "dnsAid": "550",
+     "markdownNegotiation": "6099",
+     "searchForAgents": "421",
+     "robotsTxtAiRules": "98500",
+     "contentSignals": "11198",
+     "webBotAuth": "140",
+     "apiCatalog": "1244",
+     "oauthDiscovery": "9211",
+     "oauthProtectedResource": "5275",
+     "authMd": "133",
+     "mcpServerCard": "1148",
+     "a2aAgentCard": "123",
+     "agentSkills": "893",
+     "webMcp": "2208",
+     "ard": "619",
+     "personalAgentProtocol": "75",
+     "x402": "8",
+     "mpp": "20",
+     "ucp": "5832",
+     "acp": "32",
+     "ap2": "5"
+    }
+   }
+  }
+ },
+ "ar_by_category": {
+  "CHECK": {
+   "Technology": {
+    "domains": 44351,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "36582",
+     "sitemap": "32418",
+     "linkHeaders": "5507",
+     "dnsAid": "328",
+     "markdownNegotiation": "3487",
+     "searchForAgents": "268",
+     "robotsTxtAiRules": "35605",
+     "contentSignals": "4051",
+     "webBotAuth": "121",
+     "apiCatalog": "1042",
+     "oauthDiscovery": "3011",
+     "oauthProtectedResource": "955",
+     "authMd": "121",
+     "mcpServerCard": "947",
+     "a2aAgentCard": "100",
+     "agentSkills": "758",
+     "webMcp": "944",
+     "ard": "474",
+     "personalAgentProtocol": "40",
+     "x402": "6",
+     "mpp": "15",
+     "ucp": "855",
+     "acp": "17",
+     "ap2": "4"
+    }
+   },
+   "Entertainment": {
+    "domains": 25419,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "22691",
+     "sitemap": "18685",
+     "linkHeaders": "2224",
+     "dnsAid": "93",
+     "markdownNegotiation": "883",
+     "searchForAgents": "90",
+     "robotsTxtAiRules": "22089",
+     "contentSignals": "2744",
+     "webBotAuth": "20",
+     "apiCatalog": "133",
+     "oauthDiscovery": "1109",
+     "oauthProtectedResource": "370",
+     "authMd": "13",
+     "mcpServerCard": "136",
+     "a2aAgentCard": "16",
+     "agentSkills": "75",
+     "webMcp": "214",
+     "ard": "53",
+     "personalAgentProtocol": "9",
+     "x402": "0",
+     "mpp": "4",
+     "ucp": "345",
+     "acp": "5",
+     "ap2": "0"
+    }
+   },
+   "Business & Economy": {
+    "domains": 24181,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "21110",
+     "sitemap": "19292",
+     "linkHeaders": "3542",
+     "dnsAid": "152",
+     "markdownNegotiation": "1765",
+     "searchForAgents": "116",
+     "robotsTxtAiRules": "20559",
+     "contentSignals": "1971",
+     "webBotAuth": "43",
+     "apiCatalog": "425",
+     "oauthDiscovery": "1918",
+     "oauthProtectedResource": "799",
+     "authMd": "45",
+     "mcpServerCard": "433",
+     "a2aAgentCard": "54",
+     "agentSkills": "319",
+     "webMcp": "593",
+     "ard": "201",
+     "personalAgentProtocol": "23",
+     "x402": "3",
+     "mpp": "6",
+     "ucp": "830",
+     "acp": "11",
+     "ap2": "1"
+    }
+   },
+   "Shopping & Auctions": {
+    "domains": 22315,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "21092",
+     "sitemap": "18404",
+     "linkHeaders": "1791",
+     "dnsAid": "95",
+     "markdownNegotiation": "1583",
+     "searchForAgents": "90",
+     "robotsTxtAiRules": "20813",
+     "contentSignals": "2133",
+     "webBotAuth": "17",
+     "apiCatalog": "156",
+     "oauthDiscovery": "4662",
+     "oauthProtectedResource": "4037",
+     "authMd": "14",
+     "mcpServerCard": "132",
+     "a2aAgentCard": "21",
+     "agentSkills": "117",
+     "webMcp": "1105",
+     "ard": "78",
+     "personalAgentProtocol": "6",
+     "x402": "2",
+     "mpp": "5",
+     "ucp": "4744",
+     "acp": "9",
+     "ap2": "2"
+    }
+   },
+   "Ecommerce": {
+    "domains": 19393,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "18400",
+     "sitemap": "16205",
+     "linkHeaders": "1599",
+     "dnsAid": "72",
+     "markdownNegotiation": "1412",
+     "searchForAgents": "65",
+     "robotsTxtAiRules": "18162",
+     "contentSignals": "1795",
+     "webBotAuth": "11",
+     "apiCatalog": "119",
+     "oauthDiscovery": "4534",
+     "oauthProtectedResource": "3971",
+     "authMd": "12",
+     "mcpServerCard": "103",
+     "a2aAgentCard": "19",
+     "agentSkills": "88",
+     "webMcp": "1059",
+     "ard": "57",
+     "personalAgentProtocol": "4",
+     "x402": "2",
+     "mpp": "5",
+     "ucp": "4672",
+     "acp": "9",
+     "ap2": "2"
+    }
+   },
+   "Business": {
+    "domains": 19227,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "16756",
+     "sitemap": "15354",
+     "linkHeaders": "3081",
+     "dnsAid": "126",
+     "markdownNegotiation": "1453",
+     "searchForAgents": "88",
+     "robotsTxtAiRules": "16321",
+     "contentSignals": "1587",
+     "webBotAuth": "39",
+     "apiCatalog": "348",
+     "oauthDiscovery": "1678",
+     "oauthProtectedResource": "757",
+     "authMd": "39",
+     "mcpServerCard": "364",
+     "a2aAgentCard": "37",
+     "agentSkills": "258",
+     "webMcp": "535",
+     "ard": "174",
+     "personalAgentProtocol": "19",
+     "x402": "1",
+     "mpp": "5",
+     "ucp": "814",
+     "acp": "9",
+     "ap2": "0"
+    }
+   },
+   "Education": {
+    "domains": 18402,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "15584",
+     "sitemap": "11870",
+     "linkHeaders": "1452",
+     "dnsAid": "123",
+     "markdownNegotiation": "640",
+     "searchForAgents": "42",
+     "robotsTxtAiRules": "15118",
+     "contentSignals": "1794",
+     "webBotAuth": "17",
+     "apiCatalog": "83",
+     "oauthDiscovery": "724",
+     "oauthProtectedResource": "276",
+     "authMd": "12",
+     "mcpServerCard": "87",
+     "a2aAgentCard": "13",
+     "agentSkills": "46",
+     "webMcp": "150",
+     "ard": "47",
+     "personalAgentProtocol": "5",
+     "x402": "4",
+     "mpp": "9",
+     "ucp": "302",
+     "acp": "7",
+     "ap2": "4"
+    }
+   },
+   "Society & Lifestyle": {
+    "domains": 15436,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "14273",
+     "sitemap": "12195",
+     "linkHeaders": "1404",
+     "dnsAid": "56",
+     "markdownNegotiation": "846",
+     "searchForAgents": "53",
+     "robotsTxtAiRules": "14008",
+     "contentSignals": "1516",
+     "webBotAuth": "6",
+     "apiCatalog": "99",
+     "oauthDiscovery": "3523",
+     "oauthProtectedResource": "3027",
+     "authMd": "6",
+     "mcpServerCard": "84",
+     "a2aAgentCard": "9",
+     "agentSkills": "61",
+     "webMcp": "661",
+     "ard": "49",
+     "personalAgentProtocol": "4",
+     "x402": "1",
+     "mpp": "1",
+     "ucp": "3381",
+     "acp": "5",
+     "ap2": "1"
+    }
+   },
+   "Vehicles": {
+    "domains": 9776,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "9196",
+     "sitemap": "7806",
+     "linkHeaders": "766",
+     "dnsAid": "46",
+     "markdownNegotiation": "618",
+     "searchForAgents": "38",
+     "robotsTxtAiRules": "8998",
+     "contentSignals": "1068",
+     "webBotAuth": "14",
+     "apiCatalog": "70",
+     "oauthDiscovery": "754",
+     "oauthProtectedResource": "556",
+     "authMd": "4",
+     "mcpServerCard": "60",
+     "a2aAgentCard": "6",
+     "agentSkills": "62",
+     "webMcp": "296",
+     "ard": "52",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "760",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Internet Communication": {
+    "domains": 8294,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "6896",
+     "sitemap": "5113",
+     "linkHeaders": "645",
+     "dnsAid": "45",
+     "markdownNegotiation": "300",
+     "searchForAgents": "30",
+     "robotsTxtAiRules": "6629",
+     "contentSignals": "1407",
+     "webBotAuth": "10",
+     "apiCatalog": "59",
+     "oauthDiscovery": "239",
+     "oauthProtectedResource": "55",
+     "authMd": "7",
+     "mcpServerCard": "44",
+     "a2aAgentCard": "7",
+     "agentSkills": "42",
+     "webMcp": "47",
+     "ard": "25",
+     "personalAgentProtocol": "3",
+     "x402": "1",
+     "mpp": "1",
+     "ucp": "48",
+     "acp": "2",
+     "ap2": "0"
+    }
+   },
+   "News & Media": {
+    "domains": 7319,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "6878",
+     "sitemap": "5927",
+     "linkHeaders": "722",
+     "dnsAid": "25",
+     "markdownNegotiation": "239",
+     "searchForAgents": "18",
+     "robotsTxtAiRules": "6713",
+     "contentSignals": "556",
+     "webBotAuth": "8",
+     "apiCatalog": "40",
+     "oauthDiscovery": "349",
+     "oauthProtectedResource": "40",
+     "authMd": "4",
+     "mcpServerCard": "30",
+     "a2aAgentCard": "5",
+     "agentSkills": "22",
+     "webMcp": "38",
+     "ard": "17",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "16",
+     "acp": "1",
+     "ap2": "0"
+    }
+   },
+   "Travel": {
+    "domains": 6984,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "6272",
+     "sitemap": "5148",
+     "linkHeaders": "586",
+     "dnsAid": "30",
+     "markdownNegotiation": "334",
+     "searchForAgents": "20",
+     "robotsTxtAiRules": "6106",
+     "contentSignals": "614",
+     "webBotAuth": "8",
+     "apiCatalog": "108",
+     "oauthDiscovery": "364",
+     "oauthProtectedResource": "108",
+     "authMd": "16",
+     "mcpServerCard": "134",
+     "a2aAgentCard": "18",
+     "agentSkills": "96",
+     "webMcp": "86",
+     "ard": "98",
+     "personalAgentProtocol": "56",
+     "x402": "0",
+     "mpp": "4",
+     "ucp": "52",
+     "acp": "6",
+     "ap2": "0"
+    }
+   },
+   "Sports": {
+    "domains": 6598,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "5980",
+     "sitemap": "4800",
+     "linkHeaders": "616",
+     "dnsAid": "22",
+     "markdownNegotiation": "260",
+     "searchForAgents": "20",
+     "robotsTxtAiRules": "5816",
+     "contentSignals": "804",
+     "webBotAuth": "4",
+     "apiCatalog": "34",
+     "oauthDiscovery": "494",
+     "oauthProtectedResource": "346",
+     "authMd": "4",
+     "mcpServerCard": "26",
+     "a2aAgentCard": "6",
+     "agentSkills": "24",
+     "webMcp": "112",
+     "ard": "16",
+     "personalAgentProtocol": "2",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "380",
+     "acp": "4",
+     "ap2": "0"
+    }
+   },
+   "Gaming": {
+    "domains": 4546,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "3630",
+     "sitemap": "2729",
+     "linkHeaders": "255",
+     "dnsAid": "24",
+     "markdownNegotiation": "160",
+     "searchForAgents": "27",
+     "robotsTxtAiRules": "3529",
+     "contentSignals": "632",
+     "webBotAuth": "3",
+     "apiCatalog": "25",
+     "oauthDiscovery": "143",
+     "oauthProtectedResource": "66",
+     "authMd": "2",
+     "mcpServerCard": "28",
+     "a2aAgentCard": "2",
+     "agentSkills": "16",
+     "webMcp": "33",
+     "ard": "11",
+     "personalAgentProtocol": "2",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "55",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Forums": {
+    "domains": 4515,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "3792",
+     "sitemap": "2588",
+     "linkHeaders": "135",
+     "dnsAid": "19",
+     "markdownNegotiation": "105",
+     "searchForAgents": "12",
+     "robotsTxtAiRules": "3626",
+     "contentSignals": "1025",
+     "webBotAuth": "1",
+     "apiCatalog": "10",
+     "oauthDiscovery": "55",
+     "oauthProtectedResource": "9",
+     "authMd": "1",
+     "mcpServerCard": "10",
+     "a2aAgentCard": "1",
+     "agentSkills": "8",
+     "webMcp": "8",
+     "ard": "5",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "6",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Information Technology": {
+    "domains": 4104,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "3286",
+     "sitemap": "2890",
+     "linkHeaders": "451",
+     "dnsAid": "22",
+     "markdownNegotiation": "228",
+     "searchForAgents": "18",
+     "robotsTxtAiRules": "3177",
+     "contentSignals": "308",
+     "webBotAuth": "2",
+     "apiCatalog": "68",
+     "oauthDiscovery": "235",
+     "oauthProtectedResource": "63",
+     "authMd": "7",
+     "mcpServerCard": "54",
+     "a2aAgentCard": "3",
+     "agentSkills": "43",
+     "webMcp": "54",
+     "ard": "27",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "1",
+     "ucp": "61",
+     "acp": "1",
+     "ap2": "0"
+    }
+   },
+   "Politics": {
+    "domains": 4049,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "3360",
+     "sitemap": "2592",
+     "linkHeaders": "543",
+     "dnsAid": "7",
+     "markdownNegotiation": "130",
+     "searchForAgents": "4",
+     "robotsTxtAiRules": "3256",
+     "contentSignals": "367",
+     "webBotAuth": "2",
+     "apiCatalog": "17",
+     "oauthDiscovery": "154",
+     "oauthProtectedResource": "13",
+     "authMd": "1",
+     "mcpServerCard": "8",
+     "a2aAgentCard": "0",
+     "agentSkills": "9",
+     "webMcp": "12",
+     "ard": "3",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "1",
+     "ucp": "10",
+     "acp": "1",
+     "ap2": "0"
+    }
+   },
+   "Real Estate": {
+    "domains": 3974,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "3662",
+     "sitemap": "3176",
+     "linkHeaders": "362",
+     "dnsAid": "14",
+     "markdownNegotiation": "218",
+     "searchForAgents": "18",
+     "robotsTxtAiRules": "3584",
+     "contentSignals": "394",
+     "webBotAuth": "4",
+     "apiCatalog": "54",
+     "oauthDiscovery": "210",
+     "oauthProtectedResource": "36",
+     "authMd": "4",
+     "mcpServerCard": "42",
+     "a2aAgentCard": "4",
+     "agentSkills": "32",
+     "webMcp": "52",
+     "ard": "28",
+     "personalAgentProtocol": "2",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "26",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Fashion": {
+    "domains": 3891,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "3722",
+     "sitemap": "3362",
+     "linkHeaders": "430",
+     "dnsAid": "11",
+     "markdownNegotiation": "211",
+     "searchForAgents": "10",
+     "robotsTxtAiRules": "3677",
+     "contentSignals": "309",
+     "webBotAuth": "2",
+     "apiCatalog": "23",
+     "oauthDiscovery": "1298",
+     "oauthProtectedResource": "1165",
+     "authMd": "0",
+     "mcpServerCard": "18",
+     "a2aAgentCard": "3",
+     "agentSkills": "13",
+     "webMcp": "213",
+     "ard": "13",
+     "personalAgentProtocol": "2",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "1281",
+     "acp": "1",
+     "ap2": "0"
+    }
+   },
+   "Health & Fitness": {
+    "domains": 3846,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "3459",
+     "sitemap": "3063",
+     "linkHeaders": "457",
+     "dnsAid": "9",
+     "markdownNegotiation": "193",
+     "searchForAgents": "8",
+     "robotsTxtAiRules": "3357",
+     "contentSignals": "285",
+     "webBotAuth": "2",
+     "apiCatalog": "24",
+     "oauthDiscovery": "347",
+     "oauthProtectedResource": "198",
+     "authMd": "2",
+     "mcpServerCard": "27",
+     "a2aAgentCard": "2",
+     "agentSkills": "14",
+     "webMcp": "71",
+     "ard": "7",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "220",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Health": {
+    "domains": 3846,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "3459",
+     "sitemap": "3063",
+     "linkHeaders": "457",
+     "dnsAid": "9",
+     "markdownNegotiation": "193",
+     "searchForAgents": "8",
+     "robotsTxtAiRules": "3357",
+     "contentSignals": "285",
+     "webBotAuth": "2",
+     "apiCatalog": "24",
+     "oauthDiscovery": "347",
+     "oauthProtectedResource": "198",
+     "authMd": "2",
+     "mcpServerCard": "27",
+     "a2aAgentCard": "2",
+     "agentSkills": "14",
+     "webMcp": "71",
+     "ard": "7",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "220",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Clothing": {
+    "domains": 3090,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "2983",
+     "sitemap": "2690",
+     "linkHeaders": "206",
+     "dnsAid": "7",
+     "markdownNegotiation": "166",
+     "searchForAgents": "5",
+     "robotsTxtAiRules": "2949",
+     "contentSignals": "221",
+     "webBotAuth": "0",
+     "apiCatalog": "21",
+     "oauthDiscovery": "1157",
+     "oauthProtectedResource": "1079",
+     "authMd": "1",
+     "mcpServerCard": "9",
+     "a2aAgentCard": "0",
+     "agentSkills": "8",
+     "webMcp": "189",
+     "ard": "6",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "1182",
+     "acp": "1",
+     "ap2": "0"
+    }
+   },
+   "Educational Institutions": {
+    "domains": 2987,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "2532",
+     "sitemap": "2121",
+     "linkHeaders": "390",
+     "dnsAid": "4",
+     "markdownNegotiation": "75",
+     "searchForAgents": "7",
+     "robotsTxtAiRules": "2463",
+     "contentSignals": "143",
+     "webBotAuth": "1",
+     "apiCatalog": "5",
+     "oauthDiscovery": "85",
+     "oauthProtectedResource": "14",
+     "authMd": "0",
+     "mcpServerCard": "9",
+     "a2aAgentCard": "0",
+     "agentSkills": "2",
+     "webMcp": "11",
+     "ard": "1",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "7",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Job Search & Careers": {
+    "domains": 2752,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "2532",
+     "sitemap": "2090",
+     "linkHeaders": "206",
+     "dnsAid": "22",
+     "markdownNegotiation": "144",
+     "searchForAgents": "10",
+     "robotsTxtAiRules": "2490",
+     "contentSignals": "240",
+     "webBotAuth": "14",
+     "apiCatalog": "36",
+     "oauthDiscovery": "126",
+     "oauthProtectedResource": "4",
+     "authMd": "4",
+     "mcpServerCard": "40",
+     "a2aAgentCard": "6",
+     "agentSkills": "20",
+     "webMcp": "34",
+     "ard": "20",
+     "personalAgentProtocol": "2",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "4",
+     "acp": "2",
+     "ap2": "0"
+    }
+   },
+   "Video Streaming": {
+    "domains": 2679,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "2493",
+     "sitemap": "2123",
+     "linkHeaders": "184",
+     "dnsAid": "8",
+     "markdownNegotiation": "70",
+     "searchForAgents": "9",
+     "robotsTxtAiRules": "2435",
+     "contentSignals": "210",
+     "webBotAuth": "0",
+     "apiCatalog": "5",
+     "oauthDiscovery": "92",
+     "oauthProtectedResource": "11",
+     "authMd": "0",
+     "mcpServerCard": "4",
+     "a2aAgentCard": "0",
+     "agentSkills": "1",
+     "webMcp": "9",
+     "ard": "2",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "7",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Shareware/Freeware": {
+    "domains": 2600,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "2041",
+     "sitemap": "1728",
+     "linkHeaders": "221",
+     "dnsAid": "16",
+     "markdownNegotiation": "154",
+     "searchForAgents": "12",
+     "robotsTxtAiRules": "1984",
+     "contentSignals": "246",
+     "webBotAuth": "5",
+     "apiCatalog": "33",
+     "oauthDiscovery": "113",
+     "oauthProtectedResource": "35",
+     "authMd": "6",
+     "mcpServerCard": "43",
+     "a2aAgentCard": "2",
+     "agentSkills": "27",
+     "webMcp": "25",
+     "ard": "17",
+     "personalAgentProtocol": "2",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "20",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Personal Blogs": {
+    "domains": 2420,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1967",
+     "sitemap": "1590",
+     "linkHeaders": "327",
+     "dnsAid": "20",
+     "markdownNegotiation": "97",
+     "searchForAgents": "15",
+     "robotsTxtAiRules": "1898",
+     "contentSignals": "276",
+     "webBotAuth": "1",
+     "apiCatalog": "22",
+     "oauthDiscovery": "114",
+     "oauthProtectedResource": "34",
+     "authMd": "2",
+     "mcpServerCard": "20",
+     "a2aAgentCard": "4",
+     "agentSkills": "16",
+     "webMcp": "20",
+     "ard": "9",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "26",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Hobbies & Interests": {
+    "domains": 2368,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "2055",
+     "sitemap": "1588",
+     "linkHeaders": "193",
+     "dnsAid": "13",
+     "markdownNegotiation": "146",
+     "searchForAgents": "18",
+     "robotsTxtAiRules": "2010",
+     "contentSignals": "372",
+     "webBotAuth": "1",
+     "apiCatalog": "23",
+     "oauthDiscovery": "247",
+     "oauthProtectedResource": "182",
+     "authMd": "2",
+     "mcpServerCard": "19",
+     "a2aAgentCard": "3",
+     "agentSkills": "20",
+     "webMcp": "66",
+     "ard": "13",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "223",
+     "acp": "1",
+     "ap2": "0"
+    }
+   },
+   "Economy & Finance": {
+    "domains": 2151,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1895",
+     "sitemap": "1698",
+     "linkHeaders": "224",
+     "dnsAid": "10",
+     "markdownNegotiation": "140",
+     "searchForAgents": "8",
+     "robotsTxtAiRules": "1851",
+     "contentSignals": "187",
+     "webBotAuth": "3",
+     "apiCatalog": "33",
+     "oauthDiscovery": "109",
+     "oauthProtectedResource": "18",
+     "authMd": "1",
+     "mcpServerCard": "32",
+     "a2aAgentCard": "9",
+     "agentSkills": "26",
+     "webMcp": "29",
+     "ard": "14",
+     "personalAgentProtocol": "3",
+     "x402": "2",
+     "mpp": "0",
+     "ucp": "6",
+     "acp": "1",
+     "ap2": "0"
+    }
+   },
+   "Reference": {
+    "domains": 1870,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1627",
+     "sitemap": "1109",
+     "linkHeaders": "81",
+     "dnsAid": "14",
+     "markdownNegotiation": "53",
+     "searchForAgents": "8",
+     "robotsTxtAiRules": "1556",
+     "contentSignals": "258",
+     "webBotAuth": "7",
+     "apiCatalog": "23",
+     "oauthDiscovery": "47",
+     "oauthProtectedResource": "13",
+     "authMd": "3",
+     "mcpServerCard": "17",
+     "a2aAgentCard": "4",
+     "agentSkills": "10",
+     "webMcp": "11",
+     "ard": "9",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "1",
+     "ucp": "9",
+     "acp": "1",
+     "ap2": "0"
+    }
+   },
+   "Government & Politics": {
+    "domains": 1844,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1619",
+     "sitemap": "1365",
+     "linkHeaders": "292",
+     "dnsAid": "5",
+     "markdownNegotiation": "83",
+     "searchForAgents": "5",
+     "robotsTxtAiRules": "1588",
+     "contentSignals": "175",
+     "webBotAuth": "1",
+     "apiCatalog": "15",
+     "oauthDiscovery": "89",
+     "oauthProtectedResource": "12",
+     "authMd": "1",
+     "mcpServerCard": "15",
+     "a2aAgentCard": "0",
+     "agentSkills": "5",
+     "webMcp": "16",
+     "ard": "4",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "5",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Personal Finance": {
+    "domains": 1815,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1572",
+     "sitemap": "1439",
+     "linkHeaders": "145",
+     "dnsAid": "3",
+     "markdownNegotiation": "75",
+     "searchForAgents": "5",
+     "robotsTxtAiRules": "1517",
+     "contentSignals": "83",
+     "webBotAuth": "1",
+     "apiCatalog": "14",
+     "oauthDiscovery": "76",
+     "oauthProtectedResource": "18",
+     "authMd": "4",
+     "mcpServerCard": "18",
+     "a2aAgentCard": "3",
+     "agentSkills": "16",
+     "webMcp": "20",
+     "ard": "4",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "1",
+     "ucp": "10",
+     "acp": "1",
+     "ap2": "1"
+    }
+   },
+   "Music": {
+    "domains": 1667,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1464",
+     "sitemap": "1160",
+     "linkHeaders": "132",
+     "dnsAid": "5",
+     "markdownNegotiation": "64",
+     "searchForAgents": "2",
+     "robotsTxtAiRules": "1423",
+     "contentSignals": "233",
+     "webBotAuth": "1",
+     "apiCatalog": "6",
+     "oauthDiscovery": "119",
+     "oauthProtectedResource": "92",
+     "authMd": "1",
+     "mcpServerCard": "10",
+     "a2aAgentCard": "1",
+     "agentSkills": "4",
+     "webMcp": "40",
+     "ard": "2",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "2",
+     "ucp": "104",
+     "acp": "2",
+     "ap2": "0"
+    }
+   },
+   "Food & Drink": {
+    "domains": 1586,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1425",
+     "sitemap": "1244",
+     "linkHeaders": "184",
+     "dnsAid": "3",
+     "markdownNegotiation": "100",
+     "searchForAgents": "1",
+     "robotsTxtAiRules": "1389",
+     "contentSignals": "143",
+     "webBotAuth": "0",
+     "apiCatalog": "8",
+     "oauthDiscovery": "195",
+     "oauthProtectedResource": "155",
+     "authMd": "0",
+     "mcpServerCard": "11",
+     "a2aAgentCard": "0",
+     "agentSkills": "5",
+     "webMcp": "46",
+     "ard": "5",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "184",
+     "acp": "1",
+     "ap2": "0"
+    }
+   },
+   "Shopping": {
+    "domains": 1401,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1292",
+     "sitemap": "1081",
+     "linkHeaders": "119",
+     "dnsAid": "14",
+     "markdownNegotiation": "106",
+     "searchForAgents": "21",
+     "robotsTxtAiRules": "1274",
+     "contentSignals": "177",
+     "webBotAuth": "3",
+     "apiCatalog": "24",
+     "oauthDiscovery": "76",
+     "oauthProtectedResource": "48",
+     "authMd": "2",
+     "mcpServerCard": "22",
+     "a2aAgentCard": "2",
+     "agentSkills": "20",
+     "webMcp": "36",
+     "ard": "17",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "55",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Trackers/Analytics": {
+    "domains": 1280,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1061",
+     "sitemap": "1025",
+     "linkHeaders": "238",
+     "dnsAid": "7",
+     "markdownNegotiation": "132",
+     "searchForAgents": "5",
+     "robotsTxtAiRules": "1032",
+     "contentSignals": "71",
+     "webBotAuth": "8",
+     "apiCatalog": "39",
+     "oauthDiscovery": "82",
+     "oauthProtectedResource": "12",
+     "authMd": "4",
+     "mcpServerCard": "32",
+     "a2aAgentCard": "3",
+     "agentSkills": "26",
+     "webMcp": "26",
+     "ard": "12",
+     "personalAgentProtocol": "0",
+     "x402": "1",
+     "mpp": "1",
+     "ucp": "3",
+     "acp": "1",
+     "ap2": "0"
+    }
+   },
+   "Ads": {
+    "domains": 1280,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1061",
+     "sitemap": "1025",
+     "linkHeaders": "238",
+     "dnsAid": "7",
+     "markdownNegotiation": "132",
+     "searchForAgents": "5",
+     "robotsTxtAiRules": "1032",
+     "contentSignals": "71",
+     "webBotAuth": "8",
+     "apiCatalog": "39",
+     "oauthDiscovery": "82",
+     "oauthProtectedResource": "12",
+     "authMd": "4",
+     "mcpServerCard": "32",
+     "a2aAgentCard": "3",
+     "agentSkills": "26",
+     "webMcp": "26",
+     "ard": "12",
+     "personalAgentProtocol": "0",
+     "x402": "1",
+     "mpp": "1",
+     "ucp": "3",
+     "acp": "1",
+     "ap2": "0"
+    }
+   },
+   "Government/Legal": {
+    "domains": 1236,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1087",
+     "sitemap": "905",
+     "linkHeaders": "143",
+     "dnsAid": "4",
+     "markdownNegotiation": "52",
+     "searchForAgents": "3",
+     "robotsTxtAiRules": "1063",
+     "contentSignals": "118",
+     "webBotAuth": "1",
+     "apiCatalog": "12",
+     "oauthDiscovery": "54",
+     "oauthProtectedResource": "3",
+     "authMd": "0",
+     "mcpServerCard": "11",
+     "a2aAgentCard": "0",
+     "agentSkills": "4",
+     "webMcp": "6",
+     "ard": "3",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "0",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Magazines": {
+    "domains": 1162,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1093",
+     "sitemap": "998",
+     "linkHeaders": "185",
+     "dnsAid": "4",
+     "markdownNegotiation": "39",
+     "searchForAgents": "1",
+     "robotsTxtAiRules": "1077",
+     "contentSignals": "117",
+     "webBotAuth": "0",
+     "apiCatalog": "4",
+     "oauthDiscovery": "60",
+     "oauthProtectedResource": "10",
+     "authMd": "1",
+     "mcpServerCard": "6",
+     "a2aAgentCard": "0",
+     "agentSkills": "4",
+     "webMcp": "3",
+     "ard": "3",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "3",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Home & Garden": {
+    "domains": 1136,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1071",
+     "sitemap": "951",
+     "linkHeaders": "112",
+     "dnsAid": "5",
+     "markdownNegotiation": "65",
+     "searchForAgents": "7",
+     "robotsTxtAiRules": "1045",
+     "contentSignals": "96",
+     "webBotAuth": "0",
+     "apiCatalog": "6",
+     "oauthDiscovery": "172",
+     "oauthProtectedResource": "142",
+     "authMd": "0",
+     "mcpServerCard": "6",
+     "a2aAgentCard": "1",
+     "agentSkills": "4",
+     "webMcp": "59",
+     "ard": "5",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "1",
+     "ucp": "174",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Information Security": {
+    "domains": 1131,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "939",
+     "sitemap": "749",
+     "linkHeaders": "141",
+     "dnsAid": "6",
+     "markdownNegotiation": "82",
+     "searchForAgents": "3",
+     "robotsTxtAiRules": "916",
+     "contentSignals": "87",
+     "webBotAuth": "8",
+     "apiCatalog": "24",
+     "oauthDiscovery": "51",
+     "oauthProtectedResource": "11",
+     "authMd": "4",
+     "mcpServerCard": "11",
+     "a2aAgentCard": "2",
+     "agentSkills": "15",
+     "webMcp": "16",
+     "ard": "8",
+     "personalAgentProtocol": "2",
+     "x402": "1",
+     "mpp": "1",
+     "ucp": "14",
+     "acp": "2",
+     "ap2": "0"
+    }
+   },
+   "Auctions & Marketplaces": {
+    "domains": 1063,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "987",
+     "sitemap": "768",
+     "linkHeaders": "39",
+     "dnsAid": "3",
+     "markdownNegotiation": "32",
+     "searchForAgents": "2",
+     "robotsTxtAiRules": "968",
+     "contentSignals": "101",
+     "webBotAuth": "1",
+     "apiCatalog": "5",
+     "oauthDiscovery": "28",
+     "oauthProtectedResource": "9",
+     "authMd": "0",
+     "mcpServerCard": "5",
+     "a2aAgentCard": "0",
+     "agentSkills": "6",
+     "webMcp": "6",
+     "ard": "3",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "6",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Photography": {
+    "domains": 1033,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "896",
+     "sitemap": "620",
+     "linkHeaders": "62",
+     "dnsAid": "6",
+     "markdownNegotiation": "45",
+     "searchForAgents": "5",
+     "robotsTxtAiRules": "871",
+     "contentSignals": "156",
+     "webBotAuth": "0",
+     "apiCatalog": "6",
+     "oauthDiscovery": "69",
+     "oauthProtectedResource": "50",
+     "authMd": "1",
+     "mcpServerCard": "6",
+     "a2aAgentCard": "0",
+     "agentSkills": "4",
+     "webMcp": "21",
+     "ard": "2",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "61",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Safe for Kids": {
+    "domains": 1014,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "936",
+     "sitemap": "780",
+     "linkHeaders": "70",
+     "dnsAid": "4",
+     "markdownNegotiation": "76",
+     "searchForAgents": "6",
+     "robotsTxtAiRules": "924",
+     "contentSignals": "100",
+     "webBotAuth": "0",
+     "apiCatalog": "4",
+     "oauthDiscovery": "226",
+     "oauthProtectedResource": "184",
+     "authMd": "0",
+     "mcpServerCard": "6",
+     "a2aAgentCard": "0",
+     "agentSkills": "6",
+     "webMcp": "50",
+     "ard": "4",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "222",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Audio Streaming": {
+    "domains": 1009,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "903",
+     "sitemap": "743",
+     "linkHeaders": "69",
+     "dnsAid": "4",
+     "markdownNegotiation": "38",
+     "searchForAgents": "2",
+     "robotsTxtAiRules": "881",
+     "contentSignals": "132",
+     "webBotAuth": "4",
+     "apiCatalog": "5",
+     "oauthDiscovery": "46",
+     "oauthProtectedResource": "25",
+     "authMd": "1",
+     "mcpServerCard": "8",
+     "a2aAgentCard": "0",
+     "agentSkills": "4",
+     "webMcp": "17",
+     "ard": "2",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "22",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Television": {
+    "domains": 945,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "802",
+     "sitemap": "674",
+     "linkHeaders": "54",
+     "dnsAid": "2",
+     "markdownNegotiation": "22",
+     "searchForAgents": "4",
+     "robotsTxtAiRules": "767",
+     "contentSignals": "99",
+     "webBotAuth": "0",
+     "apiCatalog": "3",
+     "oauthDiscovery": "18",
+     "oauthProtectedResource": "4",
+     "authMd": "0",
+     "mcpServerCard": "3",
+     "a2aAgentCard": "0",
+     "agentSkills": "1",
+     "webMcp": "6",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "3",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Movies": {
+    "domains": 939,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "828",
+     "sitemap": "617",
+     "linkHeaders": "45",
+     "dnsAid": "3",
+     "markdownNegotiation": "27",
+     "searchForAgents": "7",
+     "robotsTxtAiRules": "799",
+     "contentSignals": "149",
+     "webBotAuth": "0",
+     "apiCatalog": "3",
+     "oauthDiscovery": "28",
+     "oauthProtectedResource": "6",
+     "authMd": "0",
+     "mcpServerCard": "2",
+     "a2aAgentCard": "0",
+     "agentSkills": "1",
+     "webMcp": "8",
+     "ard": "1",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "6",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Religion & Spirituality": {
+    "domains": 880,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "770",
+     "sitemap": "614",
+     "linkHeaders": "126",
+     "dnsAid": "1",
+     "markdownNegotiation": "48",
+     "searchForAgents": "3",
+     "robotsTxtAiRules": "747",
+     "contentSignals": "112",
+     "webBotAuth": "1",
+     "apiCatalog": "5",
+     "oauthDiscovery": "51",
+     "oauthProtectedResource": "23",
+     "authMd": "1",
+     "mcpServerCard": "5",
+     "a2aAgentCard": "1",
+     "agentSkills": "3",
+     "webMcp": "14",
+     "ard": "4",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "27",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Religion": {
+    "domains": 880,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "770",
+     "sitemap": "614",
+     "linkHeaders": "126",
+     "dnsAid": "1",
+     "markdownNegotiation": "48",
+     "searchForAgents": "3",
+     "robotsTxtAiRules": "747",
+     "contentSignals": "112",
+     "webBotAuth": "1",
+     "apiCatalog": "5",
+     "oauthDiscovery": "51",
+     "oauthProtectedResource": "23",
+     "authMd": "1",
+     "mcpServerCard": "5",
+     "a2aAgentCard": "1",
+     "agentSkills": "3",
+     "webMcp": "14",
+     "ard": "4",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "27",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Arts": {
+    "domains": 837,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "750",
+     "sitemap": "605",
+     "linkHeaders": "98",
+     "dnsAid": "2",
+     "markdownNegotiation": "39",
+     "searchForAgents": "2",
+     "robotsTxtAiRules": "733",
+     "contentSignals": "105",
+     "webBotAuth": "0",
+     "apiCatalog": "1",
+     "oauthDiscovery": "89",
+     "oauthProtectedResource": "70",
+     "authMd": "0",
+     "mcpServerCard": "4",
+     "a2aAgentCard": "0",
+     "agentSkills": "0",
+     "webMcp": "11",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "95",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Artificial Intelligence": {
+    "domains": 763,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "689",
+     "sitemap": "681",
+     "linkHeaders": "128",
+     "dnsAid": "8",
+     "markdownNegotiation": "150",
+     "searchForAgents": "17",
+     "robotsTxtAiRules": "683",
+     "contentSignals": "109",
+     "webBotAuth": "8",
+     "apiCatalog": "62",
+     "oauthDiscovery": "86",
+     "oauthProtectedResource": "9",
+     "authMd": "3",
+     "mcpServerCard": "54",
+     "a2aAgentCard": "4",
+     "agentSkills": "48",
+     "webMcp": "31",
+     "ard": "27",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "2",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Brokerage & Investing": {
+    "domains": 741,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "673",
+     "sitemap": "597",
+     "linkHeaders": "60",
+     "dnsAid": "6",
+     "markdownNegotiation": "62",
+     "searchForAgents": "12",
+     "robotsTxtAiRules": "660",
+     "contentSignals": "68",
+     "webBotAuth": "0",
+     "apiCatalog": "16",
+     "oauthDiscovery": "47",
+     "oauthProtectedResource": "6",
+     "authMd": "0",
+     "mcpServerCard": "8",
+     "a2aAgentCard": "2",
+     "agentSkills": "12",
+     "webMcp": "6",
+     "ard": "5",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "0",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Pets": {
+    "domains": 622,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "574",
+     "sitemap": "487",
+     "linkHeaders": "62",
+     "dnsAid": "2",
+     "markdownNegotiation": "31",
+     "searchForAgents": "3",
+     "robotsTxtAiRules": "564",
+     "contentSignals": "62",
+     "webBotAuth": "0",
+     "apiCatalog": "2",
+     "oauthDiscovery": "70",
+     "oauthProtectedResource": "45",
+     "authMd": "0",
+     "mcpServerCard": "4",
+     "a2aAgentCard": "0",
+     "agentSkills": "2",
+     "webMcp": "20",
+     "ard": "2",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "52",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Charity and Non-profit": {
+    "domains": 608,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "532",
+     "sitemap": "460",
+     "linkHeaders": "149",
+     "dnsAid": "1",
+     "markdownNegotiation": "31",
+     "searchForAgents": "2",
+     "robotsTxtAiRules": "525",
+     "contentSignals": "57",
+     "webBotAuth": "0",
+     "apiCatalog": "3",
+     "oauthDiscovery": "35",
+     "oauthProtectedResource": "9",
+     "authMd": "1",
+     "mcpServerCard": "4",
+     "a2aAgentCard": "0",
+     "agentSkills": "1",
+     "webMcp": "10",
+     "ard": "1",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "5",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Weather": {
+    "domains": 560,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "480",
+     "sitemap": "318",
+     "linkHeaders": "16",
+     "dnsAid": "0",
+     "markdownNegotiation": "16",
+     "searchForAgents": "2",
+     "robotsTxtAiRules": "456",
+     "contentSignals": "28",
+     "webBotAuth": "2",
+     "apiCatalog": "2",
+     "oauthDiscovery": "6",
+     "oauthProtectedResource": "2",
+     "authMd": "0",
+     "mcpServerCard": "4",
+     "a2aAgentCard": "0",
+     "agentSkills": "4",
+     "webMcp": "2",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "0",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Coupons": {
+    "domains": 458,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "413",
+     "sitemap": "350",
+     "linkHeaders": "34",
+     "dnsAid": "6",
+     "markdownNegotiation": "33",
+     "searchForAgents": "2",
+     "robotsTxtAiRules": "409",
+     "contentSignals": "60",
+     "webBotAuth": "2",
+     "apiCatalog": "8",
+     "oauthDiscovery": "24",
+     "oauthProtectedResource": "9",
+     "authMd": "0",
+     "mcpServerCard": "2",
+     "a2aAgentCard": "0",
+     "agentSkills": "3",
+     "webMcp": "4",
+     "ard": "1",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "11",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Science": {
+    "domains": 383,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "342",
+     "sitemap": "267",
+     "linkHeaders": "33",
+     "dnsAid": "3",
+     "markdownNegotiation": "25",
+     "searchForAgents": "1",
+     "robotsTxtAiRules": "329",
+     "contentSignals": "56",
+     "webBotAuth": "1",
+     "apiCatalog": "5",
+     "oauthDiscovery": "19",
+     "oauthProtectedResource": "4",
+     "authMd": "1",
+     "mcpServerCard": "3",
+     "a2aAgentCard": "1",
+     "agentSkills": "4",
+     "webMcp": "4",
+     "ard": "3",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "5",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Cartoons & Anime": {
+    "domains": 351,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "303",
+     "sitemap": "201",
+     "linkHeaders": "16",
+     "dnsAid": "1",
+     "markdownNegotiation": "8",
+     "searchForAgents": "3",
+     "robotsTxtAiRules": "290",
+     "contentSignals": "67",
+     "webBotAuth": "0",
+     "apiCatalog": "2",
+     "oauthDiscovery": "7",
+     "oauthProtectedResource": "1",
+     "authMd": "0",
+     "mcpServerCard": "2",
+     "a2aAgentCard": "0",
+     "agentSkills": "3",
+     "webMcp": "3",
+     "ard": "1",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "1",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Parenting": {
+    "domains": 345,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "318",
+     "sitemap": "281",
+     "linkHeaders": "48",
+     "dnsAid": "1",
+     "markdownNegotiation": "12",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "308",
+     "contentSignals": "33",
+     "webBotAuth": "0",
+     "apiCatalog": "2",
+     "oauthDiscovery": "78",
+     "oauthProtectedResource": "61",
+     "authMd": "1",
+     "mcpServerCard": "2",
+     "a2aAgentCard": "0",
+     "agentSkills": "1",
+     "webMcp": "16",
+     "ard": "1",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "60",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Comic Books": {
+    "domains": 323,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "290",
+     "sitemap": "221",
+     "linkHeaders": "27",
+     "dnsAid": "3",
+     "markdownNegotiation": "10",
+     "searchForAgents": "1",
+     "robotsTxtAiRules": "277",
+     "contentSignals": "64",
+     "webBotAuth": "0",
+     "apiCatalog": "7",
+     "oauthDiscovery": "19",
+     "oauthProtectedResource": "11",
+     "authMd": "2",
+     "mcpServerCard": "5",
+     "a2aAgentCard": "0",
+     "agentSkills": "4",
+     "webMcp": "6",
+     "ard": "4",
+     "personalAgentProtocol": "2",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "11",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Dating & Relationships": {
+    "domains": 305,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "271",
+     "sitemap": "217",
+     "linkHeaders": "21",
+     "dnsAid": "2",
+     "markdownNegotiation": "16",
+     "searchForAgents": "1",
+     "robotsTxtAiRules": "265",
+     "contentSignals": "22",
+     "webBotAuth": "0",
+     "apiCatalog": "2",
+     "oauthDiscovery": "16",
+     "oauthProtectedResource": "14",
+     "authMd": "1",
+     "mcpServerCard": "2",
+     "a2aAgentCard": "0",
+     "agentSkills": "1",
+     "webMcp": "7",
+     "ard": "1",
+     "personalAgentProtocol": "1",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "13",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Lifestyle": {
+    "domains": 252,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "226",
+     "sitemap": "194",
+     "linkHeaders": "34",
+     "dnsAid": "2",
+     "markdownNegotiation": "16",
+     "searchForAgents": "1",
+     "robotsTxtAiRules": "219",
+     "contentSignals": "24",
+     "webBotAuth": "0",
+     "apiCatalog": "1",
+     "oauthDiscovery": "11",
+     "oauthProtectedResource": "2",
+     "authMd": "0",
+     "mcpServerCard": "2",
+     "a2aAgentCard": "1",
+     "agentSkills": "0",
+     "webMcp": "3",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "2",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Cryptocurrency": {
+    "domains": 247,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "214",
+     "sitemap": "204",
+     "linkHeaders": "32",
+     "dnsAid": "7",
+     "markdownNegotiation": "35",
+     "searchForAgents": "3",
+     "robotsTxtAiRules": "210",
+     "contentSignals": "46",
+     "webBotAuth": "0",
+     "apiCatalog": "14",
+     "oauthDiscovery": "8",
+     "oauthProtectedResource": "0",
+     "authMd": "1",
+     "mcpServerCard": "11",
+     "a2aAgentCard": "3",
+     "agentSkills": "7",
+     "webMcp": "3",
+     "ard": "4",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "0",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Social Networks": {
+    "domains": 246,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "215",
+     "sitemap": "106",
+     "linkHeaders": "7",
+     "dnsAid": "4",
+     "markdownNegotiation": "3",
+     "searchForAgents": "1",
+     "robotsTxtAiRules": "210",
+     "contentSignals": "24",
+     "webBotAuth": "1",
+     "apiCatalog": "1",
+     "oauthDiscovery": "60",
+     "oauthProtectedResource": "3",
+     "authMd": "0",
+     "mcpServerCard": "1",
+     "a2aAgentCard": "0",
+     "agentSkills": "0",
+     "webMcp": "1",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "2",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Internet Phone & VOIP": {
+    "domains": 180,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "154",
+     "sitemap": "145",
+     "linkHeaders": "32",
+     "dnsAid": "0",
+     "markdownNegotiation": "11",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "146",
+     "contentSignals": "11",
+     "webBotAuth": "0",
+     "apiCatalog": "2",
+     "oauthDiscovery": "17",
+     "oauthProtectedResource": "1",
+     "authMd": "0",
+     "mcpServerCard": "3",
+     "a2aAgentCard": "0",
+     "agentSkills": "2",
+     "webMcp": "3",
+     "ard": "3",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "2",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Lingerie & Bikini": {
+    "domains": 177,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "170",
+     "sitemap": "155",
+     "linkHeaders": "10",
+     "dnsAid": "0",
+     "markdownNegotiation": "7",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "168",
+     "contentSignals": "12",
+     "webBotAuth": "0",
+     "apiCatalog": "1",
+     "oauthDiscovery": "81",
+     "oauthProtectedResource": "76",
+     "authMd": "0",
+     "mcpServerCard": "1",
+     "a2aAgentCard": "1",
+     "agentSkills": "1",
+     "webMcp": "12",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "1",
+     "mpp": "0",
+     "ucp": "85",
+     "acp": "1",
+     "ap2": "1"
+    }
+   },
+   "Military": {
+    "domains": 173,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "151",
+     "sitemap": "119",
+     "linkHeaders": "19",
+     "dnsAid": "1",
+     "markdownNegotiation": "11",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "142",
+     "contentSignals": "33",
+     "webBotAuth": "1",
+     "apiCatalog": "1",
+     "oauthDiscovery": "6",
+     "oauthProtectedResource": "2",
+     "authMd": "1",
+     "mcpServerCard": "1",
+     "a2aAgentCard": "1",
+     "agentSkills": "1",
+     "webMcp": "3",
+     "ard": "1",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "3",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Military & Weapons": {
+    "domains": 173,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "151",
+     "sitemap": "119",
+     "linkHeaders": "19",
+     "dnsAid": "1",
+     "markdownNegotiation": "11",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "142",
+     "contentSignals": "33",
+     "webBotAuth": "1",
+     "apiCatalog": "1",
+     "oauthDiscovery": "6",
+     "oauthProtectedResource": "2",
+     "authMd": "1",
+     "mcpServerCard": "1",
+     "a2aAgentCard": "1",
+     "agentSkills": "1",
+     "webMcp": "3",
+     "ard": "1",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "3",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Translator": {
+    "domains": 152,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "142",
+     "sitemap": "109",
+     "linkHeaders": "13",
+     "dnsAid": "0",
+     "markdownNegotiation": "9",
+     "searchForAgents": "3",
+     "robotsTxtAiRules": "137",
+     "contentSignals": "20",
+     "webBotAuth": "0",
+     "apiCatalog": "3",
+     "oauthDiscovery": "9",
+     "oauthProtectedResource": "2",
+     "authMd": "1",
+     "mcpServerCard": "2",
+     "a2aAgentCard": "1",
+     "agentSkills": "2",
+     "webMcp": "0",
+     "ard": "1",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "2",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Arts & Crafts": {
+    "domains": 141,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "128",
+     "sitemap": "112",
+     "linkHeaders": "23",
+     "dnsAid": "0",
+     "markdownNegotiation": "16",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "123",
+     "contentSignals": "17",
+     "webBotAuth": "0",
+     "apiCatalog": "1",
+     "oauthDiscovery": "25",
+     "oauthProtectedResource": "22",
+     "authMd": "0",
+     "mcpServerCard": "0",
+     "a2aAgentCard": "0",
+     "agentSkills": "0",
+     "webMcp": "4",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "26",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Astrology": {
+    "domains": 119,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "101",
+     "sitemap": "89",
+     "linkHeaders": "5",
+     "dnsAid": "0",
+     "markdownNegotiation": "4",
+     "searchForAgents": "1",
+     "robotsTxtAiRules": "96",
+     "contentSignals": "15",
+     "webBotAuth": "0",
+     "apiCatalog": "0",
+     "oauthDiscovery": "2",
+     "oauthProtectedResource": "0",
+     "authMd": "0",
+     "mcpServerCard": "0",
+     "a2aAgentCard": "0",
+     "agentSkills": "0",
+     "webMcp": "0",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "0",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Humor": {
+    "domains": 77,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "69",
+     "sitemap": "49",
+     "linkHeaders": "1",
+     "dnsAid": "0",
+     "markdownNegotiation": "0",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "66",
+     "contentSignals": "3",
+     "webBotAuth": "0",
+     "apiCatalog": "0",
+     "oauthDiscovery": "2",
+     "oauthProtectedResource": "0",
+     "authMd": "0",
+     "mcpServerCard": "0",
+     "a2aAgentCard": "0",
+     "agentSkills": "1",
+     "webMcp": "0",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "0",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Swimsuits": {
+    "domains": 69,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "67",
+     "sitemap": "62",
+     "linkHeaders": "3",
+     "dnsAid": "0",
+     "markdownNegotiation": "4",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "64",
+     "contentSignals": "5",
+     "webBotAuth": "0",
+     "apiCatalog": "0",
+     "oauthDiscovery": "34",
+     "oauthProtectedResource": "31",
+     "authMd": "0",
+     "mcpServerCard": "1",
+     "a2aAgentCard": "0",
+     "agentSkills": "0",
+     "webMcp": "3",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "34",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Space & Astronomy": {
+    "domains": 64,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "55",
+     "sitemap": "39",
+     "linkHeaders": "12",
+     "dnsAid": "0",
+     "markdownNegotiation": "3",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "54",
+     "contentSignals": "9",
+     "webBotAuth": "0",
+     "apiCatalog": "0",
+     "oauthDiscovery": "5",
+     "oauthProtectedResource": "1",
+     "authMd": "0",
+     "mcpServerCard": "0",
+     "a2aAgentCard": "0",
+     "agentSkills": "0",
+     "webMcp": "0",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "1",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Fine Art": {
+    "domains": 61,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "58",
+     "sitemap": "46",
+     "linkHeaders": "8",
+     "dnsAid": "0",
+     "markdownNegotiation": "3",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "57",
+     "contentSignals": "11",
+     "webBotAuth": "0",
+     "apiCatalog": "0",
+     "oauthDiscovery": "5",
+     "oauthProtectedResource": "0",
+     "authMd": "0",
+     "mcpServerCard": "0",
+     "a2aAgentCard": "0",
+     "agentSkills": "0",
+     "webMcp": "2",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "2",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Professional Networking": {
+    "domains": 55,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "50",
+     "sitemap": "36",
+     "linkHeaders": "4",
+     "dnsAid": "0",
+     "markdownNegotiation": "4",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "49",
+     "contentSignals": "5",
+     "webBotAuth": "2",
+     "apiCatalog": "2",
+     "oauthDiscovery": "8",
+     "oauthProtectedResource": "0",
+     "authMd": "0",
+     "mcpServerCard": "2",
+     "a2aAgentCard": "0",
+     "agentSkills": "2",
+     "webMcp": "1",
+     "ard": "1",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "1",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "News": {
+    "domains": 54,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "46",
+     "sitemap": "22",
+     "linkHeaders": "1",
+     "dnsAid": "1",
+     "markdownNegotiation": "2",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "46",
+     "contentSignals": "7",
+     "webBotAuth": "0",
+     "apiCatalog": "1",
+     "oauthDiscovery": "0",
+     "oauthProtectedResource": "0",
+     "authMd": "0",
+     "mcpServerCard": "0",
+     "a2aAgentCard": "0",
+     "agentSkills": "1",
+     "webMcp": "0",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "0",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Messaging": {
+    "domains": 48,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "44",
+     "sitemap": "41",
+     "linkHeaders": "10",
+     "dnsAid": "0",
+     "markdownNegotiation": "5",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "43",
+     "contentSignals": "8",
+     "webBotAuth": "0",
+     "apiCatalog": "1",
+     "oauthDiscovery": "2",
+     "oauthProtectedResource": "0",
+     "authMd": "0",
+     "mcpServerCard": "0",
+     "a2aAgentCard": "0",
+     "agentSkills": "1",
+     "webMcp": "0",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "0",
+     "acp": "0",
+     "ap2": "0"
+    }
+   },
+   "Jewelry": {
+    "domains": 1,
+    "status": 200,
+    "summary": {
+     "robotsTxt": "1",
+     "sitemap": "1",
+     "linkHeaders": "0",
+     "dnsAid": "0",
+     "markdownNegotiation": "0",
+     "searchForAgents": "0",
+     "robotsTxtAiRules": "1",
+     "contentSignals": "0",
+     "webBotAuth": "0",
+     "apiCatalog": "0",
+     "oauthDiscovery": "0",
+     "oauthProtectedResource": "0",
+     "authMd": "0",
+     "mcpServerCard": "0",
+     "a2aAgentCard": "0",
+     "agentSkills": "0",
+     "webMcp": "0",
+     "ard": "0",
+     "personalAgentProtocol": "0",
+     "x402": "0",
+     "mpp": "0",
+     "ucp": "1",
+     "acp": "0",
+     "ap2": "0"
+    }
+   }
+  }
+ },
+ "who_gets_402": {
+  "ytd/CRAWL_PURPOSE": {
+   "status": 400,
+   "errors": [
+    {
+     "code": 2001,
+     "message": "1 validation error: limit_per_group limit_per_group is incompatible with AIBotsGroupingDimensions.CRAWL_PURPOSE dimension"
+    }
+   ]
+  },
+  "ytd/USER_AGENT": {
+   "ChatGPT-User": "17.394111",
+   "Meta-ExternalAgent": "15.857731",
+   "Applebot": "14.65167",
+   "ClaudeBot": "10.31052",
+   "Bytespider": "9.185358",
+   "Bingbot": "8.76738",
+   "Amazonbot": "6.347838",
+   "OAI-SearchBot": "3.809699",
+   "GPTBot": "3.637171",
+   "Googlebot": "2.852745",
+   "Claude-SearchBot": "1.943522",
+   "PerplexityBot": "1.761622",
+   "DuckAssistBot": "0.638933",
+   "CCBot": "0.413831",
+   "Perplexity-User": "0.406201",
+   "YouBot": "0.31053",
+   "MistralAI-User": "0.287814",
+   "ShapBot": "0.278373",
+   "TikTokSpider": "0.257085",
+   "Claude-User": "0.191969",
+   "cohere-ai": "0.154481",
+   "img2dataset": "0.143855",
+   "Bravebot": "0.135633",
+   "Grok": "0.08724",
+   "Meta-ExternalFetcher": "0.063583",
+   "anthropic-ai": "0.037349",
+   "Diffbot": "0.024736",
+   "FacebookBot": "0.011149",
+   "Google-CloudVertexBot": "0.00979",
+   "EchoboxBot": "0.008083",
+   "Google-NotebookLM": "0.005261",
+   "Claude-Web": "0.004773",
+   "iaskspider": "0.003449",
+   "AI2Bot": "0.002683",
+   "Timpibot": "0.001707",
+   "imgproxy": "0.001045",
+   "Cotoyogi": "0.000732",
+   "ISSCyberRiskCrawler": "0.000209",
+   "SBIntuitionsBot": "7e-05",
+   "other": "7e-05"
+  },
+  "ytd/INDUSTRY": {
+   "Gaming": "16.406412",
+   "Retail": "14.001984",
+   "Media": "10.696609",
+   "Computer Software": "5.789506",
+   "Information Technology and Services": "5.49421",
+   "Internet": "4.620033",
+   "Hospital & Health Care": "4.193773",
+   "Government Administration": "3.602669",
+   "Online Media": "3.473146",
+   "Marketing and Advertising": "3.301657",
+   "Print & Digital Media": "3.177896",
+   "Media Production": "2.381935",
+   "Hospitality": "2.313014",
+   "Gambling & Casinos": "2.293588",
+   "Telecommunications": "1.253638",
+   "Manufacturing": "1.237558",
+   "Nonprofit Organization Management": "1.200053",
+   "Consumer Services": "1.018154",
+   "Newspapers": "1.017735",
+   "Publishing": "0.844201",
+   "E-Learning": "0.76724",
+   "International Affairs": "0.744329",
+   "Wholesale": "0.695113",
+   "Health, Wellness and Fitness": "0.668669",
+   "Education Management": "0.644688",
+   "Financial Services": "0.515118",
+   "Construction": "0.502524",
+   "Ecommerce": "0.491603",
+   "Website Design & Managment": "0.434486",
+   "Information Services": "0.404928",
+   "Real Estate": "0.402279",
+   "Broadcast Media": "0.367424",
+   "Organizations": "0.255793",
+   "Primary/Secondary Education": "0.252633",
+   "Automotive": "0.236832",
+   "US Federal Government": "0.228931",
+   "Apparel & Fashion": "0.214478",
+   "Staffing and Recruiting": "0.183108",
+   "Airlines/Aviation": "0.180924",
+   "other": "3.49113"
+  },
+  "ytd/VERTICAL": {
+   "Games": "19.431044",
+   "Shopping & General Merchandise": "17.737737",
+   "Internet and Telecom": "17.370625",
+   "News, Media, and Publications": "10.070748",
+   "Computer and Electronics": "7.08421",
+   "Health": "5.804461",
+   "Law and Government": "5.438725",
+   "Business and Industry": "3.912492",
+   "Travel and Tourism": "3.05065",
+   "Gambling": "2.715895",
+   "Career and Education": "2.22887",
+   "People and Society": "1.876726",
+   "Professional Services": "1.12313",
+   "Finance": "0.730153",
+   "Real Estate": "0.476349",
+   "Beauty and Fashion": "0.343119",
+   "Autos and Vehicles": "0.280439",
+   "Art, Entertainment & Recreation": "0.146053",
+   "Digital Native": "0.102468",
+   "Gaming": "0.047822",
+   "Food and Drink": "0.020306",
+   "News": "0.006604",
+   "Sports and Fitness": "0.001376"
+  },
+  "ytd/traffic_by_purpose": {
+   "Training": "46.488806",
+   "Mixed Purpose": "42.55614",
+   "Search": "6.764897",
+   "User Action": "3.210003",
+   "Undeclared": "0.980153"
+  },
+  "ytd/status_all_ai_bots": {
+   "101": "0.033875",
+   "200": "66.928022",
+   "201": "0.078304",
+   "202": "0.121392",
+   "203": "0.139371",
+   "204": "1.389367",
+   "206": "1.226939",
+   "207": "0.006411",
+   "301": "5.941297",
+   "302": "3.864813",
+   "303": "0.113522",
+   "304": "0.549145",
+   "307": "0.191687",
+   "308": "0.262064",
+   "400": "0.222272",
+   "401": "0.138513",
+   "402": "0.08735",
+   "403": "10.95",
+   "404": "4.968195",
+   "405": "0.036124",
+   "406": "0.042717",
+   "409": "0.008421",
+   "410": "0.219754",
+   "414": "0.002092",
+   "415": "0.021235",
+   "418": "0.017003",
+   "421": "0.002306",
+   "422": "0.006161",
+   "423": "0.005027",
+   "425": "0.002178",
+   "426": "0.002151",
+   "429": "1.606782",
+   "451": "0.001617",
+   "500": "0.206543",
+   "501": "0.006069",
+   "502": "0.291898",
+   "503": "0.264791",
+   "504": "0.035036",
+   "508": "0.001874",
+   "other": "0.007684"
+  },
+  "lastMonth/CRAWL_PURPOSE": {
+   "status": 400,
+   "errors": [
+    {
+     "code": 2001,
+     "message": "1 validation error: limit_per_group limit_per_group is incompatible with AIBotsGroupingDimensions.CRAWL_PURPOSE dimension"
+    }
+   ]
+  },
+  "lastMonth/USER_AGENT": {
+   "ClaudeBot": "25.981944",
+   "Applebot": "22.682592",
+   "Bytespider": "14.987661",
+   "Meta-ExternalAgent": "8.79324",
+   "Bingbot": "5.130735",
+   "OAI-SearchBot": "4.08345",
+   "Googlebot": "2.994252",
+   "GPTBot": "2.74356",
+   "PerplexityBot": "2.51109",
+   "Amazonbot": "1.998771",
+   "Claude-SearchBot": "1.959723",
+   "ChatGPT-User": "1.861841",
+   "ShapBot": "0.975956",
+   "DuckAssistBot": "0.874951",
+   "Perplexity-User": "0.710686",
+   "CCBot": "0.500864",
+   "Bravebot": "0.225962",
+   "YouBot": "0.212425",
+   "Meta-ExternalFetcher": "0.198107",
+   "cohere-ai": "0.183529",
+   "TikTokSpider": "0.167649",
+   "Claude-User": "0.084085",
+   "img2dataset": "0.084085",
+   "Google-NotebookLM": "0.0164",
+   "MistralAI-User": "0.015619",
+   "Google-CloudVertexBot": "0.005987",
+   "iaskspider": "0.005727",
+   "Diffbot": "0.002864",
+   "EchoboxBot": "0.002603",
+   "anthropic-ai": "0.002603",
+   "AI2Bot": "0.000521",
+   "imgproxy": "0.00026",
+   "Claude-Web": "0.00026"
+  },
+  "lastMonth/INDUSTRY": {
+   "Gaming": "40.184397",
+   "Retail": "10.304288",
+   "Media": "8.523611",
+   "Computer Software": "8.313708",
+   "Internet": "5.3667",
+   "Online Media": "5.160987",
+   "Information Technology and Services": "2.463442",
+   "Government Administration": "2.46158",
+   "Gambling & Casinos": "1.741118",
+   "Hospital & Health Care": "1.462799",
+   "Media Production": "1.374371",
+   "Telecommunications": "1.102568",
+   "Hospitality": "1.100241",
+   "Apparel & Fashion": "1.078367",
+   "Manufacturing": "0.931295",
+   "Print & Digital Media": "0.620398",
+   "Newspapers": "0.527781",
+   "Education Management": "0.521265",
+   "Nonprofit Organization Management": "0.478912",
+   "Publishing": "0.472862",
+   "Consumer Services": "0.462623",
+   "E-Learning": "0.394672",
+   "Information Services": "0.392345",
+   "Website Design & Managment": "0.343476",
+   "Adult Entertainment": "0.341615",
+   "Broadcast Media": "0.337891",
+   "Marketing and Advertising": "0.270872",
+   "Entertainment": "0.261563",
+   "International Affairs": "0.244343",
+   "Organizations": "0.216883",
+   "Health, Wellness and Fitness": "0.213625",
+   "Financial Services": "0.21316",
+   "Real Estate": "0.177789",
+   "Research": "0.143348",
+   "Farming": "0.136832",
+   "Automotive": "0.136367",
+   "Wholesale": "0.098668",
+   "Banking": "0.090291",
+   "Leisure, Travel & Tourism": "0.074001",
+   "other": "1.258947"
+  },
+  "lastMonth/VERTICAL": {
+   "Games": "44.453941",
+   "Shopping & General Merchandise": "11.67082",
+   "Internet and Telecom": "10.181333",
+   "News, Media, and Publications": "9.382787",
+   "Computer and Electronics": "9.215458",
+   "Law and Government": "3.029429",
+   "Business and Industry": "1.968305",
+   "Gambling": "1.926087",
+   "Health": "1.865334",
+   "Travel and Tourism": "1.377247",
+   "Beauty and Fashion": "1.231542",
+   "Career and Education": "1.087382",
+   "Professional Services": "0.798546",
+   "People and Society": "0.74706",
+   "Finance": "0.353193",
+   "Digital Native": "0.201825",
+   "Real Estate": "0.196676",
+   "Autos and Vehicles": "0.150854",
+   "Art, Entertainment & Recreation": "0.105031",
+   "Gaming": "0.041704",
+   "Food and Drink": "0.015446"
+  },
+  "lastMonth/traffic_by_purpose": {
+   "Mixed Purpose": "42.443702",
+   "Training": "41.532404",
+   "Search": "11.521249",
+   "User Action": "3.462935",
+   "Undeclared": "1.03971"
+  },
+  "lastMonth/status_all_ai_bots": {
+   "101": "0.038001",
+   "200": "64.632462",
+   "201": "0.075668",
+   "202": "0.152397",
+   "203": "0.030039",
+   "204": "1.320772",
+   "206": "0.73714",
+   "301": "5.909634",
+   "302": "2.474129",
+   "303": "0.100858",
+   "304": "0.454643",
+   "307": "0.234375",
+   "308": "0.342008",
+   "400": "0.241944",
+   "401": "0.205011",
+   "402": "0.099408",
+   "403": "12.741237",
+   "404": "6.382587",
+   "405": "0.019405",
+   "406": "0.070354",
+   "409": "0.008047",
+   "410": "0.27043",
+   "412": "0.000849",
+   "414": "0.000837",
+   "415": "0.002797",
+   "416": "0.001465",
+   "418": "0.010251",
+   "421": "0.004967",
+   "422": "0.004842",
+   "423": "0.005771",
+   "425": "0.004438",
+   "429": "2.658415",
+   "451": "0.001729",
+   "500": "0.17931",
+   "501": "0.003585",
+   "502": "0.189785",
+   "503": "0.372388",
+   "504": "0.01101",
+   "508": "0.002294",
+   "other": "0.004718"
+  }
+ },
+ "bot_categories": [
+  "ACADEMIC_RESEARCH",
+  "ADVERTISING_AND_MARKETING",
+  "AI_ASSISTANT",
+  "AI_CRAWLER",
+  "COMMERCE",
+  "FEED_FETCHER",
+  "MONITORING_AND_ANALYTICS",
+  "OTHER",
+  "PAGE_PREVIEW",
+  "SEARCH_ENGINE_CRAWLER",
+  "SEARCH_ENGINE_OPTIMIZATION",
+  "SECURITY"
+ ],
+ "payment_related_bots": [
+  {
+   "name": "2checkout",
+   "operator": "Verifone",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "2Checkout Payment Platform's webhooks integration for notifying websites about payment events. Now operated by Verifone."
+  },
+  {
+   "name": "Adyen",
+   "operator": "Adyen",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "The Adyen webhooks integration sends HTTP requests to inform web servers about payment-related events."
+  },
+  {
+   "name": "AgentDrives Agent",
+   "operator": "AgentDrives",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "AI agent that test-drives SaaS like a user: sign up, use, pay, cancel, delete. Low volume, never bypasses CAPTCHAs."
+  },
+  {
+   "name": "AIStoreShopperCheck",
+   "operator": "Stelar Digital LLC",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "Single identified visit per store, on the store owner's request, to grade AI-shopper readability. Obeys robots.txt."
+  },
+  {
+   "name": "Alien Agent",
+   "operator": "Extraterrestrial Intelligence Co",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "AI agent that opens websites on behalf of Alien app users to complete their tasks. Signed with Web Bot Auth."
+  },
+  {
+   "name": "Amazon Buy For Me",
+   "operator": "Amazon",
+   "category": "COMMERCE",
+   "kind": "BOT",
+   "description": "Buy For Me agent places orders on e-commerce websites at the direction of customers."
+  },
+  {
+   "name": "Ameen",
+   "operator": "Mahmood Thamer A. Alreefi (CR 201087-1, Bahrain)",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "WhatsApp personal assistant for Gulf households; opens specific pages per user request. No crawling, logins or payments."
+  },
+  {
+   "name": "AntiCloneBot",
+   "operator": "AntiClone",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "AntiCloneBot finds copies of online shops and Fake Shops"
+  },
+  {
+   "name": "Appearance",
+   "operator": "Appearance",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "Opens a shop page when an Appearance member asks to see themselves in it. No crawling, training or CAPTCHA solving."
+  },
+  {
+   "name": "Argios Monitoring Bot",
+   "operator": "IPS INTERNATIONNAL",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "A website monitoring bot from the ARGIOS platform that verifies a website's compliance with payment service."
+  },
+  {
+   "name": "AuditShopBot",
+   "operator": "AuditShop",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Checks Slovak e-shops for legally required consumer information, on request. GET only, obeys robots.txt and blocks."
+  },
+  {
+   "name": "BarefootBuyer CatalogSync",
+   "operator": "BarefootBuyer",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Daily stock/price check of supplier shops for our customers; ~1 req/product/day; obeys robots.txt; no AI training."
+  },
+  {
+   "name": "BeerSeekrBot",
+   "operator": "Seekr Group ApS",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Price comparison crawler for Beerseekr: indexes beer shops' prices, shows excerpts, links back to the shop."
+  },
+  {
+   "name": "BigBookPrices Bot",
+   "operator": "BigBookPrices",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Collects price, stock, ISBN and URLs from public product pages of EU comic and book shops for BigBookPrices.eu."
+  },
+  {
+   "name": "BikefuchsBot",
+   "operator": "Bikefuchs",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Price crawler run solely by bikefuchs.com (bike parts price comparison). Reads shop product pages for price/stock."
+  },
+  {
+   "name": "Bling ERP",
+   "operator": "Bling",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Bling is an online ERP system that integrates with ecommerce platforms."
+  },
+  {
+   "name": "Blockaid",
+   "operator": "Blockaid",
+   "category": "SECURITY",
+   "kind": "BOT",
+   "description": "Scanning the internet to find malicious sites that scam crypto users into draining their wallets"
+  },
+  {
+   "name": "BorderxBot",
+   "operator": "Borderxlab (Nubestore AI)",
+   "category": "AI_CRAWLER",
+   "kind": "BOT",
+   "description": "E-commerce product crawler operated by Borderxlab"
+  },
+  {
+   "name": "BryndsBot",
+   "operator": "Corollarium",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Price-comparison crawler for brynds.com: shows shop prices and product facts, each offer linking back to the shop."
+  },
+  {
+   "name": "Caelo",
+   "operator": "Caelo Holdings Inc.",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Personal wellness agent, live today in private beta. Shops and books for users in a browser. Signed with Web Bot Auth."
+  },
+  {
+   "name": "Capsulae",
+   "operator": "Capsulae",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Reads fashion brands' public product pages to show new arrivals and restocks, with links to the brand's own shop."
+  },
+  {
+   "name": "CartAI Agentic Commerce as a Service",
+   "operator": "CartAI",
+   "category": "COMMERCE",
+   "kind": "AGENT",
+   "description": "CartAI B2B rails combine execution, payments, loyalty and affiliate networks to facilitate agentic commerce"
+  },
+  {
+   "name": "Cerebro",
+   "operator": "Cerebro Technologies, Inc.",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Assistant used by many people. Each visit is one user's confirmed task, up to checkout. Signed, never disguised."
+  },
+  {
+   "name": "Channable",
+   "operator": "Channable",
+   "category": "ADVERTISING_AND_MARKETING",
+   "kind": "BOT",
+   "description": "Channable is a tool used by some Cloudflare customers. The tool downloads data from the customers' systems for marketing automation and e-commerce automation."
+  },
+  {
+   "name": "ChargeBee",
+   "operator": "ChargeBee",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Chargebee provides a webhooks integration to notify web severs of payment events."
+  },
+  {
+   "name": "CirclinInventoryBot",
+   "operator": "Circlin",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Finds Shopify merchants and collects public business metadata for Circlin's research. Respects robots.txt."
+  },
+  {
+   "name": "Cloudsurf",
+   "operator": "Shopify",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "Agent browser for Sidekick and other agents"
+  },
+  {
+   "name": "Coinbase Webhooks",
+   "operator": "Coinbase",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Coinbase Webhooks are automated messages sent from the Coinbase platform to a user's server, used for notifying users about events such as receiving crypto payments."
+  },
+  {
+   "name": "CommerceGeekBot",
+   "operator": "Commerce Geek",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Monthly crawl of a few public pages per online store to record its platform and tools. Obeys robots.txt."
+  },
+  {
+   "name": "Coveo Bot",
+   "operator": "Coveo",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Coveo  provide services to website, customer service and commerce solutions so they can feature relevant experiences to their end users; said services are based on a unified index which crawls websites when configured so by our customers."
+  },
+  {
+   "name": "creativestyle Agentic Readiness Check",
+   "operator": "creativestyle",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "AGENT",
+   "description": "On-demand audit of how well AI agents can find, read and use a shop or website. GET only, respects robots.txt."
+  },
+  {
+   "name": "Crevio Agent",
+   "operator": "Crevio",
+   "category": "COMMERCE",
+   "kind": "AGENT",
+   "description": "Crevio's AI agent, browsing the web on behalf of merchants to run their online businesses."
+  },
+  {
+   "name": "Cro Metrics Agent Readiness test agent",
+   "operator": "Cro Metrics",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Tests if AI agents can complete customer tasks on websites, for Cro Metrics reports. Honors robots.txt; never pays."
+  },
+  {
+   "name": "Cur8Bot",
+   "operator": "Untangle Software Limited",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Reads public product listings from independent producers' shops for Cur8's discovery sites. Obeys robots.txt."
+  },
+  {
+   "name": "DataEnricher",
+   "operator": "MARK-APP",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "Fetches public product pages on a webshop\u2019s request to extract facts for new AI-written product texts. No AI training."
+  },
+  {
+   "name": "DeepSahelBot",
+   "operator": "Deep Sahel",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Weekly index of GCC online stores: platform, payments, delivery. Obeys robots.txt. No AI training, no personal data."
+  },
+  {
+   "name": "Dekordia Automation Bot",
+   "operator": "Dekordia",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Automated bot used by Dekordia for supplier data access, stock checks and order processing."
+  },
+  {
+   "name": "DiscountBot",
+   "operator": "discount.ro",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Bot for discount.ro shopping price indexer"
+  },
+  {
+   "name": "ecom-bot",
+   "operator": "falto.net",
+   "category": "ADVERTISING_AND_MARKETING",
+   "kind": "AGENT",
+   "description": "Walk E-commerce servers to provide link verification and debugging information, including images and html content."
+  },
+  {
+   "name": "EnrutaDiscovery",
+   "operator": "Enruta",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "BOT",
+   "description": "Checks online stores' public product pages and catalogs for AI-shopping readiness. Obeys robots.txt; max 1 request/s."
+  },
+  {
+   "name": "Errand",
+   "operator": "James Bachmeier",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Personal assistant that browses, compares, and checks out for a signed-in user after they approve each purchase."
+  },
+  {
+   "name": "EuPlatesc IPN Bot",
+   "operator": "EuPlatesc",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "EuPlatesc payment gateway webhook engine for sending Instant Payment Notifications (IPN) to merchants."
+  },
+  {
+   "name": "EvoUptimeBot",
+   "operator": "Evo Agency Ltd.",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Built-in uptime monitoring for the EvoCommerce platform"
+  },
+  {
+   "name": "Exodus",
+   "operator": "Exodus",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "A crypto wallet application to manage cryptocurrencies like Bitcoin, Ethereum, Ripple, and more. Secure."
+  },
+  {
+   "name": "FiableBot",
+   "operator": "DIGIZONE SARL (Fiable.tn)",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Crawler of Fiable.tn, a Tunisian online shop directory. Checks shops' public pages to compute a trust score."
+  },
+  {
+   "name": "FilamentRadarPriceBot",
+   "operator": "FilamentRadar",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "3D printing filament price comparison (PL/EU). Reads public prices, links buyers to shops. Respects robots.txt."
+  },
+  {
+   "name": "FindwiseBot",
+   "operator": "Findwise LLC",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "BOT",
+   "description": "AI shopping audits. UA: FindwiseBot/0.1 (+https://getfindwise.com/bot). Ed25519; honors robots.txt and crawl limits."
+  },
+  {
+   "name": "FirmlyAI Bot",
+   "operator": "Firmly",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "FirmlyAI Bot navigates e-commerce websites for agentic commerce workflows"
+  },
+  {
+   "name": "FittedBot",
+   "operator": "Durima LLC",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "A weekly read of public product listings so members can be sent to each store's own checkout."
+  },
+  {
+   "name": "Foregenix ThreatView/WebScan",
+   "operator": "Foregenix Limited",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Foregenix perform security and risk scanning on the web sites of eCommerce merchants for a number of banks and card brands globally. The service assists these organisations in controlling and identifying fraud and financial losses, with a particular focus on trying to identify compromised merchants before they end up in the card brand's compromise investigation process. Early detection (prior to fraud losses escalating) can save the banks and merchants alike considerable sums.\nThe solution has two primary modes of operation\nScanning for active malware, this normally entails pulling a very limited number of pages within a sandboxed context for analysis at various stages of DOM initialisation. From the target sites perspective, the operation is simply another browser requesting a small number of pages as normal.\nScanning for known publicly exploitable vulnerabilities and outdated software solutions as these attributes are frequently exploited by threat actors to introduce malware targeting financial information.  Typically a complete scan comprises less than one hundred requests and is already rate limited on our side.\n\nScanning is always \"passive\" in nature, relying on GET, HEAD and OPTIONS requests only. The scanning heads by default abide by the \"robots.txt\" file but this can be overridden by the scan initiator (usually one of our banking clients). This override, to force a scan/assessment is not actioned all that frequently."
+  },
+  {
+   "name": "FuelMadeBot",
+   "operator": "FUEL MADE",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "BOT",
+   "description": "Reads public Shopify store pages for FUEL MADE's AI Visibility Checks, when an owner asks and daily for clients."
+  },
+  {
+   "name": "FyndAgent",
+   "operator": "Fynd",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "Fynd's AI stylist agent: prices and buys only what a shopper asks for, with their approval."
+  },
+  {
+   "name": "GeedoProductFinder",
+   "operator": "Geedo SIA",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "E-commerce site indexer searches for products to show across regional Geedo shopping portals"
+  },
+  {
+   "name": "GeedoShopProductFinder",
+   "operator": "Geedo SIA",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "GeedoShopProductFinder is the automated crawl"
+  },
+  {
+   "name": "GenticOne Gateway",
+   "operator": "GenticOne",
+   "category": "FEED_FETCHER",
+   "kind": "BOT",
+   "description": "Serves a store's catalog to AI shopping agents. Fetches only sites whose owner connected them to GenticOne Gateway."
+  },
+  {
+   "name": "GitHub-Hookshot",
+   "operator": "GitHub, Inc.",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "GitHub-Hookshot delivers webhook event payloa"
+  },
+  {
+   "name": "GlopalBot",
+   "operator": "Glopal",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "GlopalBot crawls e-commerce sites to collect content for translation and translation quality checks."
+  },
+  {
+   "name": "google-xrawler",
+   "operator": "Google",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Google's user-triggered fetcher for merchant product feeds. Fetches XML product feeds from e-commerce sites for syncing with Google Merchant Center."
+  },
+  {
+   "name": "GoPay",
+   "operator": "GoPay.cz",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "GoPay payment getaway http notification service"
+  },
+  {
+   "name": "GrandrankerBot",
+   "operator": "Grandranker",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "BOT",
+   "description": "SEO audits and blog content for our own Shopify merchants: reads their homepage, sitemap, policies and up to 20 pages."
+  },
+  {
+   "name": "GrimlaBot",
+   "operator": "Cloudier",
+   "category": "FEED_FETCHER",
+   "kind": "BOT",
+   "description": "Crawler for Grimla, a product discovery service: reads shops' public pages, product feeds and images. Obeys robots.txt."
+  },
+  {
+   "name": "Groovinads",
+   "operator": "Groovinads",
+   "category": "ADVERTISING_AND_MARKETING",
+   "kind": "BOT",
+   "description": "The Groovinads bot gathers data from e-commerce websites to support its ad services."
+  },
+  {
+   "name": "gtmspy",
+   "operator": "gtmspy",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Tracking audit on request: a real Chrome browses a store like a shopper to check its analytics, ads and cookie banner."
+  },
+  {
+   "name": "hankbot",
+   "operator": "hank.parts",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "On a user's request, checks single product pages for car part price and stock, then links the buyer to the shop."
+  },
+  {
+   "name": "HavenBot",
+   "operator": "Denis Galashevskii",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "User-directed HAVEN agent: fetches a requested page as HTML; does not search or train models."
+  },
+  {
+   "name": "Henry Shopping Agent",
+   "operator": "Henry Labs",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Executes checkout via browser automation using a user's card and signed mandate"
+  },
+  {
+   "name": "HikaShop Support Agent",
+   "operator": "Hikari Software",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "HikaShop support's browser: opens the shop pages a merchant asks us to check, a few per ticket. No crawling."
+  },
+  {
+   "name": "idea89-assistant",
+   "operator": "idea89",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "On request only: reads a store's public product catalogue for a free idea89 AI shopping demo. Signed; obeys robots.txt."
+  },
+  {
+   "name": "Idealo",
+   "operator": "Idealo internet GmbH",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Germany's largest price comparison service. Runs four crawler variants (pricevalidator, badgechecker, inventoryanalyser, inventory-image-downloader) to verify partner shop prices, check badge integration, analyse inventory, and download product images."
+  },
+  {
+   "name": "IjazBot",
+   "operator": "Ijaz (ijaz.ai)",
+   "category": "FEED_FETCHER",
+   "kind": "BOT",
+   "description": "Reads public news feeds and articles for Ijaz morning briefs. Obeys robots.txt, 1 req/s per site, no paywalls."
+  },
+  {
+   "name": "InstaClaw",
+   "operator": "InstaClaw",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Each person's own AI agent on its own computer. It visits sites only to do errands its owner asks for."
+  },
+  {
+   "name": "ItsSoldOutStockCheckerBot",
+   "operator": "It's Sold Out Limited (itssoldout.com)",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Checks retailer product pages for stock and price for It's Sold Out's stock checker sites, with links back to the shop."
+  },
+  {
+   "name": "Jagged Pixel UptimeBot",
+   "operator": "Jagged Pixel Inc.",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Uptime is a synthetic monitoring tool allowing Shopify merchants to validate key customer flows are not broken after making theme changes."
+  },
+  {
+   "name": "Jumio",
+   "operator": "Coinbase",
+   "category": "SECURITY",
+   "kind": "BOT",
+   "description": "Digital ID Verification and Scanning Tool used by Coinbase team."
+  },
+  {
+   "name": "KalicartGlobalBot",
+   "operator": "KaliCart",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Indexes product catalogs of WooCommerce stores that opted in via the KaliCart Bridge plugin, for AI shopping agents."
+  },
+  {
+   "name": "Kongi",
+   "operator": "Kongi",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Shopping app: reads public product pages (price, sizes in stock) so shoppers can buy. A person places each order."
+  },
+  {
+   "name": "KrasaBot",
+   "operator": "krasa.one",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Price comparison crawler for cosmetics shops in Ukraine (krasa.one). Obeys robots.txt; signed with Web Bot Auth."
+  },
+  {
+   "name": "Lijstje.nl",
+   "operator": "Digital Intelligence BV",
+   "category": "PAGE_PREVIEW",
+   "kind": "AGENT",
+   "description": "The Lijstje.nl bot visits web shop pages to fetch product details (name, picture, IDs) for wish lists."
+  },
+  {
+   "name": "LimpiAudit",
+   "operator": "Payot Global",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "BOT",
+   "description": "SEO and GEO crawler for Limpi audits, producing technical diagnostics and prioritized recommendations."
+  },
+  {
+   "name": "Link CLI",
+   "operator": "Link",
+   "category": "COMMERCE",
+   "kind": "AGENT",
+   "description": "Link lets your agents spend on your behalf. Your payment credentials are never exposed. You approve every purchase."
+  },
+  {
+   "name": "LotAndOriginBot",
+   "operator": "Lot & Origin",
+   "category": "FEED_FETCHER",
+   "kind": "BOT",
+   "description": "Reads specialty food shops' public product feeds nightly to list products, prices and stock, linking to each shop."
+  },
+  {
+   "name": "LyraBot",
+   "operator": "Lyra",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Crawler of Lyra, a curated shopping search. Reads public product pages of listed stores and links back to them."
+  },
+  {
+   "name": "MagaziniteBGBot",
+   "operator": "Online Bulgaria Ltd",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Price comparison crawler for Magazinite.bg, a free price comparison website for Bulgarian online shops operated by Online Bulgaria Ltd. It reads sitemaps and public product pages and collects facts only (product name, price, availability, barcode/model and URL), so visitors can compare prices and go directly to the shop's own product page. Honors robots.txt including Crawl-delay, at most 1 request per second per site, stops on 403/429 or any challenge, never accesses logins, carts or checkout. Opt-out: User-agent: MagaziniteBGBot / Disallow: / in robots.txt (rules for its earlier name MagaziniteBot are honored too), or email office@onlinebulgaria.bg."
+  },
+  {
+   "name": "MagekwikScanner",
+   "operator": "4KTechnologies Ltd",
+   "category": "SECURITY",
+   "kind": "BOT",
+   "description": "Passive security and PCI-exposure audit for Magento 2 and Adobe Commerce storefronts. GET/HEAD only, user-initiated."
+  },
+  {
+   "name": "MagnetmeBot",
+   "operator": "Magnet.me",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "MagnetmeBot checks the websites of our paying customers and ensures the job openings are being kept in sync"
+  },
+  {
+   "name": "MechaLedgerBot",
+   "operator": "MechaLedger",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Price-comparison crawler for robotics shops: reads public product pages for listed prices. Honours robots.txt."
+  },
+  {
+   "name": "MeiraJobsBot",
+   "operator": "2460 Health Tech, Inc.",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Reads organ donation and transplant job postings and shows them in full on jobs.meira.life, with pay and hiring data."
+  },
+  {
+   "name": "Mergado",
+   "operator": "Mergado Technologies, s.r.o.",
+   "category": "FEED_FETCHER",
+   "kind": "BOT",
+   "description": "MergadoBot downloads product feeds and collects data from partner platforms for e-commerce and marketing automation."
+  },
+  {
+   "name": "Metorik",
+   "operator": "Metorik",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Analytics and email automation service used by eCommerce businesses. Metorik syncs data from customer sites by making API requests to their sites."
+  },
+  {
+   "name": "Mollie Bot",
+   "operator": "Mollie B.V.",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Mollie B.V. is a payment service provider. We use webhooks to notify our merchants about updates to their payments."
+  },
+  {
+   "name": "Montonio Webhooks",
+   "operator": "Montonio",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Montonio's payment gateway sends webhooks about payment or shipment status changes to our merchants' stores"
+  },
+  {
+   "name": "MrPennyworthShopper",
+   "operator": "Zulven",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "Shopping agent for one person at a time: reads a shop's own product page for price and stock. No crawling or checkout."
+  },
+  {
+   "name": "Nekuda Payment Executor",
+   "operator": "Nekuda",
+   "category": "COMMERCE",
+   "kind": "AGENT",
+   "description": "Executes secure checkout via browser agent using user card and signed mandate."
+  },
+  {
+   "name": "NodiCheckup",
+   "operator": "Nodi AI",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Fetches a few public pages of a shop only when someone runs Nodi's free AI check-up on it. User-triggered, no crawling."
+  },
+  {
+   "name": "NordaluxAgenticCheck",
+   "operator": "Nordalux",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "AGENT",
+   "description": "Read-only storefront audits for AI and agentic-commerce readiness using Web Bot Auth."
+  },
+  {
+   "name": "NormiscanBot",
+   "operator": "NormiScan",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "GDPR, legal and accessibility checks of French shops on request. Baptiste PORTA EI, SIRET 79897381400022"
+  },
+  {
+   "name": "Nudge",
+   "operator": "Nudge",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Checks stock on single product pages that shoppers chose to watch in the Nudge iOS app, at a low rate. Stops on request."
+  },
+  {
+   "name": "OAV.io-User",
+   "operator": "OneAuctionView LLC",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "For OAV.io car shoppers: reads a dealer's car/contact pages to send their question, rechecks the car. Obeys robots.txt"
+  },
+  {
+   "name": "OkidokesBot",
+   "operator": "Okidokes, Inc.",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Reads public product listings for Okidokes, a product discovery app that links shoppers back to each store."
+  },
+  {
+   "name": "Omnisend",
+   "operator": "Omnisend",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Bot for checking omnisend integration in woocommerce shops and shopify"
+  },
+  {
+   "name": "OttomAgent",
+   "operator": "Ottom",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Checks if an AI shopping agent can find, evaluate and buy from an online store, tells a merchant where it gets stuck."
+  },
+  {
+   "name": "Pantheon Purchase Agent",
+   "operator": "Pantheon Intellect Inc.",
+   "category": "COMMERCE",
+   "kind": "AGENT",
+   "description": "A user-directed shopping agent that reads retailer offers, prepares carts, and operates checkout for buyers."
+  },
+  {
+   "name": "Payhawk Invoice Fetching Agent",
+   "operator": "Payhawk",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Automated browser bot that fetches invoices for users from supplier websites and attaches them to their expense records."
+  },
+  {
+   "name": "PayMeMerchantBot",
+   "operator": "PayMe",
+   "category": "OTHER",
+   "kind": "BOT",
+   "description": "PayMe payment provider bot that reads merchants' public pages and catalogs to verify identity, policies and goods sold"
+  },
+  {
+   "name": "Paymentic",
+   "operator": "Paymentic",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Delivers real-time payment notifications and event updates to merchant webhook endpoints."
+  },
+  {
+   "name": "PayPal",
+   "operator": "PayPal",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "The PayPal webhooks is part of Paypal's Instant Payment Notification message service, automatically notifying merchants of events related to Paypal transactions."
+  },
+  {
+   "name": "PayPal Presentment Crawler",
+   "operator": "PayPal",
+   "category": "AI_CRAWLER",
+   "kind": "BOT",
+   "description": "PayPal Presentment Crawler is an automated crawler to review merchant checkout and paypal product presence for quality"
+  },
+  {
+   "name": "payroll-bot",
+   "operator": "ADP",
+   "category": "AI_CRAWLER",
+   "kind": "BOT",
+   "description": "payroll-bot is an AI crawler operated by ADP, Inc. to collect publicly available legal and payroll documentation."
+  },
+  {
+   "name": "PB Integra\u00e7\u00f5es",
+   "operator": "Alegra Mundi Pty Ltd",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "It sends payment update notifications to users that are integrated with PB Integra\u00e7\u00f5es."
+  },
+  {
+   "name": "PegasusKYA",
+   "operator": "Pegasus Source LLC",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Read-only checker that tests if AI shopping agents can find, enter and reach checkout on stores. Honors robots.txt."
+  },
+  {
+   "name": "PeristyleBot",
+   "operator": "Peristyle",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Fetches recipe a user asked to shop, or from creators who opted in, to build grocery carts."
+  },
+  {
+   "name": "PermitsPros Agent",
+   "operator": "PermitsPros Comm Inc",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Permit agent of PermitsPros Comm Inc (since 2008): files and tracks permits on city portals for authorized clients."
+  },
+  {
+   "name": "PeruzeBot",
+   "operator": "Peruze",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Checks product prices and availability for the Peruze shopping app. Obeys robots.txt."
+  },
+  {
+   "name": "Picqer WooCommerce API Client",
+   "operator": "Picqer",
+   "category": "OTHER",
+   "kind": "BOT",
+   "description": "Picqer WooCommerce API Client"
+  },
+  {
+   "name": "Pingbo",
+   "operator": "A40 Labs",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "Pingbo's per-user cloud browser. Acts only on its user's own requests; hands sign-ins, CAPTCHAs and payments to them."
+  },
+  {
+   "name": "PituLKBot",
+   "operator": "Raffles Online Platforms",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Shows Sri Lankan classified and shop ads as cards linking back to the source. Obeys robots.txt. No AI training."
+  },
+  {
+   "name": "Potions",
+   "operator": "Potions",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "The Potions bot fetches product feeds and crawls data from its customers' websites, used for e-commerce related services."
+  },
+  {
+   "name": "PreciumBot",
+   "operator": "Precium",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Spanish price comparison bot (precium.es): fetches product images and checks shop pages. Respects robots.txt."
+  },
+  {
+   "name": "PretAlertBot",
+   "operator": "PretAlert.ro",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Price-comparison crawler for PretAlert.ro: reads public shop prices, obeys robots.txt, signed with Web Bot Auth."
+  },
+  {
+   "name": "PS5StockCheckerBot",
+   "operator": "It's Sold Out Limited",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Checks public PS5 product pages to show shoppers live stock and prices, linking back. Obeys robots.txt and Retry-After."
+  },
+  {
+   "name": "Pulso360 Agent",
+   "operator": "Pulso360",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "User-directed shopping agent: builds a cart for one user, who pays on their own device. Signed with Web Bot Auth."
+  },
+  {
+   "name": "QuickPay Callback",
+   "operator": "QuickPay",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "QuickPay payment callback service that posts transaction notifications to merchant endpoints."
+  },
+  {
+   "name": "R3 Radio Research Agent",
+   "operator": "R3 Radio Research (Robert's Research & Radios LLC)",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "R3 Radio Research browser agent for its own accounts and hobby research. One operator, low volume, obeys robots.txt."
+  },
+  {
+   "name": "RainWorx Webhook Relay",
+   "operator": "RainWorx",
+   "category": "COMMERCE",
+   "kind": "BOT",
+   "description": "RainWorx's server-to-server relay that delivers payment webhooks to AuctionWorx merchant sites."
+  },
+  {
+   "name": "RatingCoffeeBot",
+   "operator": "Rating Coffee",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Reads roasters' shops to keep Rating Coffee's catalog accurate. Facts only, never text or photos; obeys robots.txt."
+  },
+  {
+   "name": "RaveetoBot",
+   "operator": "Raveeto",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Nightly price and stock checks of Canadian bike shops for raveeto.com, a bike-deals site. Respects robots.txt."
+  },
+  {
+   "name": "Razorpay Webhook",
+   "operator": "Razorpay",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Razorpay sends webhooks back to ecommerce sites."
+  },
+  {
+   "name": "RelevaBot",
+   "operator": "Releva.ai",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Fetches the pages a store adds to its Releva AI sales agent's knowledge base, so it can answer shoppers. Never crawls."
+  },
+  {
+   "name": "RelvatoBot",
+   "operator": "Relvato",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Website-monitoring agent: real-browser checks of pages, checkout, login and uptime, on sites their owners connected."
+  },
+  {
+   "name": "Remi",
+   "operator": "Recharge",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Remi is a texting assistant that helps people manage their subscriptions."
+  },
+  {
+   "name": "Remode",
+   "operator": "Remode",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "Reads one product page per shopper request; rechecks items shoppers chose to watch. Signed. Obeys robots.txt."
+  },
+  {
+   "name": "Renopal",
+   "operator": "RenoPal",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Price-comparison crawler for Belgian DIY retailers. Obeys robots.txt, one request at a time, links back to the shop."
+  },
+  {
+   "name": "repryntt agent",
+   "operator": "ai158z",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Your own AI agent: does tasks its paying owner starts, one page at a time. No challenge solving; asks before buying."
+  },
+  {
+   "name": "Retikle",
+   "operator": "Retikle",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Reads public product availability on UK shops to alert collectors of restocks. Openly identified, signed"
+  },
+  {
+   "name": "RigSoukBot",
+   "operator": "Syspeek SARLAU",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Reads public product pages and catalogue data (name, price in MAD, stock, specs) of online shops honouring robots.txt."
+  },
+  {
+   "name": "ROJI",
+   "operator": "ROJI",
+   "category": "COMMERCE",
+   "kind": "BOT",
+   "description": "Signs ROJI's outbound webhook deliveries and identity fetches with Web Bot Auth HTTP Message Signatures (Ed25519)."
+  },
+  {
+   "name": "RoktCrawl",
+   "operator": "Rokt",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "RoktCrawl is Rokt's crawler that maps page types on the storefronts of Rokt's own commerce partners."
+  },
+  {
+   "name": "RollSteward Fabricsearch Bot",
+   "operator": "RollSteward",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Roll Steward's crawler: indexes products from fabric online shops nightly; every result links back to the shop."
+  },
+  {
+   "name": "RomyBot",
+   "operator": "romy",
+   "category": "FEED_FETCHER",
+   "kind": "BOT",
+   "description": "Keeps romy's home-decor catalog up to date: reads public product lists and pages, at most 1 request per second per shop."
+  },
+  {
+   "name": "Roominate",
+   "operator": "Roominate",
+   "category": "FEED_FETCHER",
+   "kind": "BOT",
+   "description": "Syncs products and publishes images for WooCommerce stores whose owners connected them to Roominate. Signed requests."
+  },
+  {
+   "name": "RWN-CashbackRates",
+   "operator": "Referral World News",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Referral World News LLC reads public cashback rates on shopping portals daily. Honors robots.txt; signs requests."
+  },
+  {
+   "name": "RyeBot",
+   "operator": "Rye",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Agentic checkout assistant that purchases products on behalf of end users with their explicit consent."
+  },
+  {
+   "name": "Sage Shopping Agent",
+   "operator": "Sage",
+   "category": "COMMERCE",
+   "kind": "BOT",
+   "description": "An agent that makes purchases on behalf of the customer, after the customer\u2019s direct approval."
+  },
+  {
+   "name": "Sansec Security Monitor",
+   "operator": "Sansec Security Monitor",
+   "category": "SECURITY",
+   "kind": "BOT",
+   "description": "Enhances e-commerce security by monitoring stores, crucial for preventing data breaches & fighting digital skimming."
+  },
+  {
+   "name": "SebTechDevBot",
+   "operator": "SebTechDev",
+   "category": "FEED_FETCHER",
+   "kind": "BOT",
+   "description": "Reads public product recall pages of Dutch shops and the NVWA every 30 minutes for the free app Terugroepactie."
+  },
+  {
+   "name": "SendTillyBot",
+   "operator": "SendTilly",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Checks what AI shopping agents see on retailers\u2019 sites, for retailers who commission it. Never completes a purchase."
+  },
+  {
+   "name": "Shannon",
+   "operator": "Cluesmith LLC",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "The browser of Shannon (askshannon.ai), a personal assistant. Acts on a site only when its user asks; not a crawler."
+  },
+  {
+   "name": "Shop E2E Bot",
+   "operator": "Runa",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Runa\u2019s automated bot tests browsing, carts, checkout, and order emails on sandbox storefronts through GitLab CI."
+  },
+  {
+   "name": "ShopcheckBot",
+   "operator": "Digitally Crafted",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Uptime and buyer-journey monitoring for Shopify stores, run only on stores whose owners installed Shopcheck."
+  },
+  {
+   "name": "Shopify-Captain-Hook",
+   "operator": "Shopify",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Shopify-Captain-Hook is a system used by Shopify to deliver webhooks. It sends automated messages to a user's server when specific events occur within their Shopify store."
+  },
+  {
+   "name": "ShopSpotterBot",
+   "operator": "ShopSpotter",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Checks UK shops' public product pages for ShopSpotter's restock and price alerts. Signs requests, obeys robots.txt."
+  },
+  {
+   "name": "ShotGeniusBot",
+   "operator": "ShotGenius",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Indexes specialty coffee roasters' public catalogues for the ShotGenius app, linking to their shops. No AI training."
+  },
+  {
+   "name": "SimPay",
+   "operator": "Payments Solution Sp. z o.o.",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "SimPay-IPN is the Instant Payment Notificatio"
+  },
+  {
+   "name": "SimpleClosure",
+   "operator": "SimpleClosure",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "A bot that assists customers in dissolving their company by performing administrative actions on their behalf."
+  },
+  {
+   "name": "Snipcart",
+   "operator": "Snipcart",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Snipcart is an e-commerce solution for developers."
+  },
+  {
+   "name": "SolaranlageTippsBot",
+   "operator": "solaranlage-tipps.de",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Updates price and availability of partner shop products from public product pages listed in the shop's sitemap.xml."
+  },
+  {
+   "name": "Sora Caisse POS",
+   "operator": "Sora Caisse POS",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "POS software connected to prestashop ecommerce website"
+  },
+  {
+   "name": "Spark Shipping",
+   "operator": "Spark Shipping",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Spark Shipping is eCommerce automation software for retailers running WooCommerce"
+  },
+  {
+   "name": "Spotify",
+   "operator": "spotify",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "Fetches content from publishers licensed through Cloudflare pay-per-use to generate personalized Spotify podcasts"
+  },
+  {
+   "name": "Google StoreBot",
+   "operator": "Google",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "BOT",
+   "description": "The Google StoreBot is a search-engine-based program that automatically 'crawls' through web pages to gather and analyse data. Google uses crawlers that go through product pages and checkout processes using machine learning algorithms to fill in forms with information such as delivery addresses, and help compile other information on price, delivery, payments and more."
+  },
+  {
+   "name": "StorePrism",
+   "operator": "StorePrism",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Identifies what Shopify stores run and tracks their public catalog and inventory to estimate sales. Honours robots.txt."
+  },
+  {
+   "name": "StoreRouterBot",
+   "operator": "Octogen Systems, Inc.",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "StoreRouterBot extracts public ecommerce product data for catalogs, product search, and AI shopping."
+  },
+  {
+   "name": "Stripe",
+   "operator": "Stripe",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "The Stripe Webhooks service allows Stripe to push  real-time event data to customers' application webhook endpoint when events happen in their Stripe account."
+  },
+  {
+   "name": "stripe_apple_pay_verify_ownership",
+   "operator": "Stripe",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Verify ownership of your domain with Apple Pay"
+  },
+  {
+   "name": "Stripebot",
+   "operator": "Stripe",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Stripebot is the Stripe automated web crawler that collects data from their users' websites. They use the collected data to provide services to their users and to comply with financial regulations."
+  },
+  {
+   "name": "StrollBot",
+   "operator": "StrollBot",
+   "category": "FEED_FETCHER",
+   "kind": "BOT",
+   "description": "StrollBot is automated bot to get products from precise Shopify Brand."
+  },
+  {
+   "name": "suppsvergleich",
+   "operator": "Kaiserlich Solutions",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Daily price check for suppsvergleich.de: reads supplement prices and label data from listed shops; follows robots.txt."
+  },
+  {
+   "name": "Take a NAP",
+   "operator": "Take a NAP",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Exchanges data with online shops whose owners connected them to Take a NAP, with the access those owners granted."
+  },
+  {
+   "name": "Talos by LuccaBuilds",
+   "operator": "LuccaBuilds",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "User-directed AI agent by 68.134.571 LUCCA RODRIGUES ASSUNCAO PINTO (LuccaBuilds), CNPJ 68.134.571/0001-52."
+  },
+  {
+   "name": "TeardownBot",
+   "operator": "Teardown",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Reads only the shop pages their owner asks Teardown to review. Obeys robots.txt; never crawls, signs in or buys."
+  },
+  {
+   "name": "TereventAuditBot",
+   "operator": "Terevent",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "BOT",
+   "description": "On-request AEO/SEO audit of a single shop. Not an indexing crawler, no training data; obeys robots.txt, max 1 req/s."
+  },
+  {
+   "name": "Tersign-Prober",
+   "operator": "Tersign",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Monitors HTTP 402 paid endpoints: status, published payment terms, signature validity. GET only; obeys robots.txt."
+  },
+  {
+   "name": "TheRealDealBot",
+   "operator": "Real Deal Technologies (The Real Deal)",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "TheRealDealBot builds www.therealdeal.shop, a deal comparison site. it reads retailers\u2019 public product pages"
+  },
+  {
+   "name": "TinySEOBot",
+   "operator": "TinySEO",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "BOT",
+   "description": "Audits Shopify stores for broken links, SEO and accessibility; findings link back to each source page, no AI training."
+  },
+  {
+   "name": "Trackplanner-Feed",
+   "operator": "Trackplanner",
+   "category": "FEED_FETCHER",
+   "kind": "BOT",
+   "description": "Daily price and stock lookups at model railway shops for Trackplanner parts lists. Signed requests, obeys robots.txt."
+  },
+  {
+   "name": "TreasureVault",
+   "operator": "TreasureVault",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Collects public product data from webshops, for collectors to compare where to buy."
+  },
+  {
+   "name": "TrustedShops AI Trust Audit Bot",
+   "operator": "trstd",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "AGENT",
+   "description": "Performs a check how well a website can be understood by AI systems. Every check triggered by a person entering a URL."
+  },
+  {
+   "name": "Trustly",
+   "operator": "Trustly Group AB",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Trustly will send notifications / callbacks to merchant's system to provide updates on payment statuses."
+  },
+  {
+   "name": "UCPCheckerBot",
+   "operator": "UCP Checker",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Checks whether online stores conform to the Universal Commerce Protocol (UCP) and publishes public status pages."
+  },
+  {
+   "name": "UPIFY",
+   "operator": "UPIFY",
+   "category": "AI_ASSISTANT",
+   "kind": "BOT",
+   "description": "Shopping assistant that online stores install on their own sites. Content serves only that store, never AI training."
+  },
+  {
+   "name": "UrbanFox-Fennec",
+   "operator": "UrbanFox",
+   "category": "SECURITY",
+   "kind": "BOT",
+   "description": "Fennec by UrbanFox scans e-commerce sites for checkout, promo and refund abuse paths. Same-site\nonly; obeys robots.txt."
+  },
+  {
+   "name": "utsolurbot",
+   "operator": "utsolur.is",
+   "category": "SEARCH_ENGINE_CRAWLER",
+   "kind": "BOT",
+   "description": "Finds current sales in Icelandic online shops for utsolur.is and links shoppers to them."
+  },
+  {
+   "name": "Visually.io Shopify Editor",
+   "operator": "Visually.io",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Shopify theme editor alternative for live, real-time store editing via a secure iframe and controlled proxy."
+  },
+  {
+   "name": "Vouch by HitPay",
+   "operator": "HitPay Payment Solutions Inc",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Vouch by HitPay's checkout browser: pays at a store for a verified person who approved that exact purchase."
+  },
+  {
+   "name": "WatchMyRivalsBot",
+   "operator": "WatchMyRivals",
+   "category": "ACADEMIC_RESEARCH",
+   "kind": "BOT",
+   "description": "Daily reader of public e-commerce product catalogs for competitive monitoring; obeys robots.txt, signed requests."
+  },
+  {
+   "name": "Worldline Bot",
+   "operator": "Worldline",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "The Worldline Bot is associated with Worldline, a payment and transactional services company. It handles notifications and callbacks related to payment processing."
+  },
+  {
+   "name": "WorldPay",
+   "operator": "WorldPay",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Payment confirmation callbacks to ecommerce backends"
+  },
+  {
+   "name": "ZaltricChecker",
+   "operator": "Zaltric",
+   "category": "SEARCH_ENGINE_OPTIMIZATION",
+   "kind": "AGENT",
+   "description": "Checks if a shop is ready for AI shopping assistants (UCP), only when a person asks for a check at check.zaltric.com."
+  },
+  {
+   "name": "ZaltricWindow",
+   "operator": "Zaltric",
+   "category": "COMMERCE",
+   "kind": "AGENT",
+   "description": "Calls only Odoo shops whose owner installed the Zaltric app, at fixed /zaltric/ API addresses, for AI shopping orders."
+  },
+  {
+   "name": "ZamenPriceBot",
+   "operator": "Zamen",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "Zamen's page reader: reads public shop pages when a merchant asks. Honours robots.txt, 1 req/s per site. No training."
+  },
+  {
+   "name": "Zentria",
+   "operator": "Profileo",
+   "category": "MONITORING_AND_ANALYTICS",
+   "kind": "BOT",
+   "description": "Monitoring for PrestaShop framework, make a scan which implies a dozen calls, each hour"
+  },
+  {
+   "name": "Zineps",
+   "operator": "Zineps",
+   "category": "COMMERCE",
+   "kind": "BOT",
+   "description": "Polls e-commerce platforms to manage orders. Also contacts carriers to create labels and retrieve tracking status."
+  },
+  {
+   "name": "ZipchatBot",
+   "operator": "Zipchat Inc",
+   "category": "AI_ASSISTANT",
+   "kind": "AGENT",
+   "description": "AI assistant for e-commerce stores. Only crawls sites upon request from the site owner."
+  }
+ ],
+ "bots_by_category_ytd": {
+  "SEARCH_ENGINE_CRAWLER": "34.403271",
+  "AI_CRAWLER": "19.883081",
+  "SEARCH_ENGINE_OPTIMIZATION": "12.052121",
+  "MONITORING_AND_ANALYTICS": "9.020981",
+  "ADVERTISING_AND_MARKETING": "8.426156",
+  "PAGE_PREVIEW": "8.413724",
+  "AI_ASSISTANT": "4.761974",
+  "ACADEMIC_RESEARCH": "1.730703",
+  "SECURITY": "1.147603",
+  "other": "0.160385"
+ },
+ "calls": [
+  {
+   "path": "agent_readiness/summary/NOT_A_DIMENSION",
+   "params": {},
+   "status": 400
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {},
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECKS",
+   "params": {},
+   "status": 400
+  },
+  {
+   "path": "agent_readiness/summary/STANDARD",
+   "params": {},
+   "status": 400
+  },
+  {
+   "path": "agent_readiness/summary/STANDARDS",
+   "params": {},
+   "status": 400
+  },
+  {
+   "path": "agent_readiness/summary/CATEGORY",
+   "params": {},
+   "status": 400
+  },
+  {
+   "path": "agent_readiness/summary/LEVEL",
+   "params": {},
+   "status": 400
+  },
+  {
+   "path": "agent_readiness/summary/SCORE",
+   "params": {},
+   "status": 400
+  },
+  {
+   "path": "agent_readiness/summary/DOMAIN_CATEGORY",
+   "params": {},
+   "status": 400
+  },
+  {
+   "path": "agent_readiness/summary/FEATURE",
+   "params": {},
+   "status": 400
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-04-13"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-04-20"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-04-27"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-05-04"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-05-11"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-05-18"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-05-25"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-06-01"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-06-08"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-06-15"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-06-22"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-06-29"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-07-06"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-07-13"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-07-20"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-07-27"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-08-03"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-08-10"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-08-17"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-08-24"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-08-31"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-09-07"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-09-14"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-09-21"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-09-28"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-10-05"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-10-12"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-10-19"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-10-26"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-11-02"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-11-09"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-11-16"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-11-23"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-11-30"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "date": "2026-12-07"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Technology"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Entertainment"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Business & Economy"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Shopping & Auctions"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Ecommerce"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Business"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Education"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Society & Lifestyle"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Vehicles"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Internet Communication"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "News & Media"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Travel"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Sports"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Gaming"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Forums"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Information Technology"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Politics"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Real Estate"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Fashion"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Health & Fitness"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Health"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Clothing"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Educational Institutions"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Job Search & Careers"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Video Streaming"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Shareware/Freeware"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Personal Blogs"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Hobbies & Interests"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Economy & Finance"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Reference"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Government & Politics"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Personal Finance"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Music"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Food & Drink"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Shopping"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Trackers/Analytics"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Ads"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Government/Legal"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Magazines"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Home & Garden"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Information Security"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Auctions & Marketplaces"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Photography"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Safe for Kids"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Audio Streaming"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Television"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Movies"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Religion & Spirituality"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Religion"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Arts"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Artificial Intelligence"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Brokerage & Investing"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Pets"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Charity and Non-profit"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Weather"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Coupons"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Science"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Cartoons & Anime"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Parenting"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Comic Books"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Dating & Relationships"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Lifestyle"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Cryptocurrency"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Social Networks"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Internet Phone & VOIP"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Lingerie & Bikini"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Military"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Military & Weapons"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Translator"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Arts & Crafts"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Astrology"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Humor"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Swimsuits"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Space & Astronomy"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Fine Art"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Professional Networking"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "News"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Messaging"
+   },
+   "status": 200
+  },
+  {
+   "path": "agent_readiness/summary/CHECK",
+   "params": {
+    "domainCategory": "Jewelry"
+   },
+   "status": 200
+  },
+  {
+   "path": "ai/bots/summary/CRAWL_PURPOSE",
+   "params": {
+    "dateStart": "2026-01-01T00:00:00Z",
+    "dateEnd": "2026-12-10T00:00:00Z",
+    "responseStatus": 402,
+    "limitPerGroup": 40
+   },
+   "status": 400
+  },
+  {
+   "path": "ai/bots/summary/USER_AGENT",
+   "params": {
+    "dateStart": "2026-01-01T00:00:00Z",
+    "dateEnd": "2026-12-10T00:00:00Z",
+    "responseStatus": 402,
+    "limitPerGroup": 40
+   },
+   "status": 200
+  },
+  {
+   "path": "ai/bots/summary/INDUSTRY",
+   "params": {
+    "dateStart": "2026-01-01T00:00:00Z",
+    "dateEnd": "2026-12-10T00:00:00Z",
+    "responseStatus": 402,
+    "limitPerGroup": 40
+   },
+   "status": 200
+  },
+  {
+   "path": "ai/bots/summary/VERTICAL",
+   "params": {
+    "dateStart": "2026-01-01T00:00:00Z",
+    "dateEnd": "2026-12-10T00:00:00Z",
+    "responseStatus": 402,
+    "limitPerGroup": 40
+   },
+   "status": 200
+  },
+  {
+   "path": "ai/bots/summary/CRAWL_PURPOSE",
+   "params": {
+    "dateStart": "2026-01-01T00:00:00Z",
+    "dateEnd": "2026-12-10T00:00:00Z"
+   },
+   "status": 200
+  },
+  {
+   "path": "ai/bots/summary/RESPONSE_STATUS",
+   "params": {
+    "dateStart": "2026-01-01T00:00:00Z",
+    "dateEnd": "2026-12-10T00:00:00Z",
+    "limitPerGroup": 40
+   },
+   "status": 200
+  },
+  {
+   "path": "ai/bots/summary/CRAWL_PURPOSE",
+   "params": {
+    "dateStart": "2026-11-01T00:00:00Z",
+    "dateEnd": "2026-12-01T00:00:00Z",
+    "responseStatus": 402,
+    "limitPerGroup": 40
+   },
+   "status": 400
+  },
+  {
+   "path": "ai/bots/summary/USER_AGENT",
+   "params": {
+    "dateStart": "2026-11-01T00:00:00Z",
+    "dateEnd": "2026-12-01T00:00:00Z",
+    "responseStatus": 402,
+    "limitPerGroup": 40
+   },
+   "status": 200
+  },
+  {
+   "path": "ai/bots/summary/INDUSTRY",
+   "params": {
+    "dateStart": "2026-11-01T00:00:00Z",
+    "dateEnd": "2026-12-01T00:00:00Z",
+    "responseStatus": 402,
+    "limitPerGroup": 40
+   },
+   "status": 200
+  },
+  {
+   "path": "ai/bots/summary/VERTICAL",
+   "params": {
+    "dateStart": "2026-11-01T00:00:00Z",
+    "dateEnd": "2026-12-01T00:00:00Z",
+    "responseStatus": 402,
+    "limitPerGroup": 40
+   },
+   "status": 200
+  },
+  {
+   "path": "ai/bots/summary/CRAWL_PURPOSE",
+   "params": {
+    "dateStart": "2026-11-01T00:00:00Z",
+    "dateEnd": "2026-12-01T00:00:00Z"
+   },
+   "status": 200
+  },
+  {
+   "path": "ai/bots/summary/RESPONSE_STATUS",
+   "params": {
+    "dateStart": "2026-11-01T00:00:00Z",
+    "dateEnd": "2026-12-01T00:00:00Z",
+    "limitPerGroup": 40
+   },
+   "status": 200
+  },
+  {
+   "path": "bots",
+   "params": {
+    "limit": 2000
+   },
+   "status": 200
+  },
+  {
+   "path": "bots/summary/BOT_CATEGORY",
+   "params": {
+    "dateStart": "2026-01-01T00:00:00Z",
+    "dateEnd": "2026-12-10T00:00:00Z"
+   },
+   "status": 200
+  }
+ ]
+}

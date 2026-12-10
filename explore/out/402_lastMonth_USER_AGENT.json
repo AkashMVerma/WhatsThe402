@@ -1,0 +1,71 @@
+{
+ "path": "ai/bots/summary/USER_AGENT",
+ "params": {
+  "dateStart": "2026-11-01T00:00:00Z",
+  "dateEnd": "2026-12-01T00:00:00Z",
+  "responseStatus": 402,
+  "limitPerGroup": 40
+ },
+ "status": 200,
+ "body": {
+  "success": true,
+  "errors": [],
+  "result": {
+   "summary_0": {
+    "ClaudeBot": "25.981944",
+    "Applebot": "22.682592",
+    "Bytespider": "14.987661",
+    "Meta-ExternalAgent": "8.79324",
+    "Bingbot": "5.130735",
+    "OAI-SearchBot": "4.08345",
+    "Googlebot": "2.994252",
+    "GPTBot": "2.74356",
+    "PerplexityBot": "2.51109",
+    "Amazonbot": "1.998771",
+    "Claude-SearchBot": "1.959723",
+    "ChatGPT-User": "1.861841",
+    "ShapBot": "0.975956",
+    "DuckAssistBot": "0.874951",
+    "Perplexity-User": "0.710686",
+    "CCBot": "0.500864",
+    "Bravebot": "0.225962",
+    "YouBot": "0.212425",
+    "Meta-ExternalFetcher": "0.198107",
+    "cohere-ai": "0.183529",
+    "TikTokSpider": "0.167649",
+    "Claude-User": "0.084085",
+    "img2dataset": "0.084085",
+    "Google-NotebookLM": "0.0164",
+    "MistralAI-User": "0.015619",
+    "Google-CloudVertexBot": "0.005987",
+    "iaskspider": "0.005727",
+    "Diffbot": "0.002864",
+    "EchoboxBot": "0.002603",
+    "anthropic-ai": "0.002603",
+    "AI2Bot": "0.000521",
+    "imgproxy": "0.00026",
+    "Claude-Web": "0.00026"
+   },
+   "meta": {
+    "dateRange": [
+     {
+      "startTime": "2026-11-01T00:00:00Z",
+      "endTime": "2026-12-01T00:00:00Z"
+     }
+    ],
+    "confidenceInfo": {
+     "level": null,
+     "annotations": []
+    },
+    "normalization": "PERCENTAGE",
+    "lastUpdated": "2026-12-10T01:30:00Z",
+    "units": [
+     {
+      "name": "*",
+      "value": "requests"
+     }
+    ]
+   }
+  }
+ }
+}

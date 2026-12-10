@@ -1,0 +1,78 @@
+{
+ "path": "ai/bots/summary/USER_AGENT",
+ "params": {
+  "dateStart": "2026-01-01T00:00:00Z",
+  "dateEnd": "2026-12-10T00:00:00Z",
+  "responseStatus": 402,
+  "limitPerGroup": 40
+ },
+ "status": 200,
+ "body": {
+  "success": true,
+  "errors": [],
+  "result": {
+   "summary_0": {
+    "ChatGPT-User": "17.394111",
+    "Meta-ExternalAgent": "15.857731",
+    "Applebot": "14.65167",
+    "ClaudeBot": "10.31052",
+    "Bytespider": "9.185358",
+    "Bingbot": "8.76738",
+    "Amazonbot": "6.347838",
+    "OAI-SearchBot": "3.809699",
+    "GPTBot": "3.637171",
+    "Googlebot": "2.852745",
+    "Claude-SearchBot": "1.943522",
+    "PerplexityBot": "1.761622",
+    "DuckAssistBot": "0.638933",
+    "CCBot": "0.413831",
+    "Perplexity-User": "0.406201",
+    "YouBot": "0.31053",
+    "MistralAI-User": "0.287814",
+    "ShapBot": "0.278373",
+    "TikTokSpider": "0.257085",
+    "Claude-User": "0.191969",
+    "cohere-ai": "0.154481",
+    "img2dataset": "0.143855",
+    "Bravebot": "0.135633",
+    "Grok": "0.08724",
+    "Meta-ExternalFetcher": "0.063583",
+    "anthropic-ai": "0.037349",
+    "Diffbot": "0.024736",
+    "FacebookBot": "0.011149",
+    "Google-CloudVertexBot": "0.00979",
+    "EchoboxBot": "0.008083",
+    "Google-NotebookLM": "0.005261",
+    "Claude-Web": "0.004773",
+    "iaskspider": "0.003449",
+    "AI2Bot": "0.002683",
+    "Timpibot": "0.001707",
+    "imgproxy": "0.001045",
+    "Cotoyogi": "0.000732",
+    "ISSCyberRiskCrawler": "0.000209",
+    "SBIntuitionsBot": "7e-05",
+    "other": "7e-05"
+   },
+   "meta": {
+    "dateRange": [
+     {
+      "startTime": "2025-12-29T00:00:00Z",
+      "endTime": "2026-12-07T00:00:00Z"
+     }
+    ],
+    "confidenceInfo": {
+     "level": null,
+     "annotations": []
+    },
+    "normalization": "PERCENTAGE",
+    "lastUpdated": "2026-12-10T01:30:00Z",
+    "units": [
+     {
+      "name": "*",
+      "value": "requests"
+     }
+    ]
+   }
+  }
+ }
+}

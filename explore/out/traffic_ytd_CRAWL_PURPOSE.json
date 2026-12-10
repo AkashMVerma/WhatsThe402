@@ -1,0 +1,41 @@
+{
+ "path": "ai/bots/summary/CRAWL_PURPOSE",
+ "params": {
+  "dateStart": "2026-01-01T00:00:00Z",
+  "dateEnd": "2026-12-10T00:00:00Z"
+ },
+ "status": 200,
+ "body": {
+  "success": true,
+  "errors": [],
+  "result": {
+   "summary_0": {
+    "Training": "46.488806",
+    "Mixed Purpose": "42.55614",
+    "Search": "6.764897",
+    "User Action": "3.210003",
+    "Undeclared": "0.980153"
+   },
+   "meta": {
+    "dateRange": [
+     {
+      "startTime": "2025-12-29T00:00:00Z",
+      "endTime": "2026-12-07T00:00:00Z"
+     }
+    ],
+    "confidenceInfo": {
+     "level": null,
+     "annotations": []
+    },
+    "normalization": "PERCENTAGE",
+    "lastUpdated": "2026-12-10T01:30:00Z",
+    "units": [
+     {
+      "name": "*",
+      "value": "requests"
+     }
+    ]
+   }
+  }
+ }
+}

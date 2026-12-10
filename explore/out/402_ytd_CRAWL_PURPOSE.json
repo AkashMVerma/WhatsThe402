@@ -1,0 +1,20 @@
+{
+ "path": "ai/bots/summary/CRAWL_PURPOSE",
+ "params": {
+  "dateStart": "2026-01-01T00:00:00Z",
+  "dateEnd": "2026-12-10T00:00:00Z",
+  "responseStatus": 402,
+  "limitPerGroup": 40
+ },
+ "status": 400,
+ "body": {
+  "errors": [
+   {
+    "code": 2001,
+    "message": "1 validation error: limit_per_group limit_per_group is incompatible with AIBotsGroupingDimensions.CRAWL_PURPOSE dimension"
+   }
+  ],
+  "success": false,
+  "result": {}
+ }
+}

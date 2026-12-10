@@ -1,0 +1,78 @@
+{
+ "path": "ai/bots/summary/INDUSTRY",
+ "params": {
+  "dateStart": "2026-01-01T00:00:00Z",
+  "dateEnd": "2026-12-10T00:00:00Z",
+  "responseStatus": 402,
+  "limitPerGroup": 40
+ },
+ "status": 200,
+ "body": {
+  "success": true,
+  "errors": [],
+  "result": {
+   "summary_0": {
+    "Gaming": "16.406412",
+    "Retail": "14.001984",
+    "Media": "10.696609",
+    "Computer Software": "5.789506",
+    "Information Technology and Services": "5.49421",
+    "Internet": "4.620033",
+    "Hospital & Health Care": "4.193773",
+    "Government Administration": "3.602669",
+    "Online Media": "3.473146",
+    "Marketing and Advertising": "3.301657",
+    "Print & Digital Media": "3.177896",
+    "Media Production": "2.381935",
+    "Hospitality": "2.313014",
+    "Gambling & Casinos": "2.293588",
+    "Telecommunications": "1.253638",
+    "Manufacturing": "1.237558",
+    "Nonprofit Organization Management": "1.200053",
+    "Consumer Services": "1.018154",
+    "Newspapers": "1.017735",
+    "Publishing": "0.844201",
+    "E-Learning": "0.76724",
+    "International Affairs": "0.744329",
+    "Wholesale": "0.695113",
+    "Health, Wellness and Fitness": "0.668669",
+    "Education Management": "0.644688",
+    "Financial Services": "0.515118",
+    "Construction": "0.502524",
+    "Ecommerce": "0.491603",
+    "Website Design & Managment": "0.434486",
+    "Information Services": "0.404928",
+    "Real Estate": "0.402279",
+    "Broadcast Media": "0.367424",
+    "Organizations": "0.255793",
+    "Primary/Secondary Education": "0.252633",
+    "Automotive": "0.236832",
+    "US Federal Government": "0.228931",
+    "Apparel & Fashion": "0.214478",
+    "Staffing and Recruiting": "0.183108",
+    "Airlines/Aviation": "0.180924",
+    "other": "3.49113"
+   },
+   "meta": {
+    "dateRange": [
+     {
+      "startTime": "2025-12-29T00:00:00Z",
+      "endTime": "2026-12-07T00:00:00Z"
+     }
+    ],
+    "confidenceInfo": {
+     "level": null,
+     "annotations": []
+    },
+    "normalization": "PERCENTAGE",
+    "lastUpdated": "2026-12-10T01:30:00Z",
+    "units": [
+     {
+      "name": "*",
+      "value": "requests"
+     }
+    ]
+   }
+  }
+ }
+}

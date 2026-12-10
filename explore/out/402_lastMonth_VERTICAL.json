@@ -1,0 +1,59 @@
+{
+ "path": "ai/bots/summary/VERTICAL",
+ "params": {
+  "dateStart": "2026-11-01T00:00:00Z",
+  "dateEnd": "2026-12-01T00:00:00Z",
+  "responseStatus": 402,
+  "limitPerGroup": 40
+ },
+ "status": 200,
+ "body": {
+  "success": true,
+  "errors": [],
+  "result": {
+   "summary_0": {
+    "Games": "44.453941",
+    "Shopping & General Merchandise": "11.67082",
+    "Internet and Telecom": "10.181333",
+    "News, Media, and Publications": "9.382787",
+    "Computer and Electronics": "9.215458",
+    "Law and Government": "3.029429",
+    "Business and Industry": "1.968305",
+    "Gambling": "1.926087",
+    "Health": "1.865334",
+    "Travel and Tourism": "1.377247",
+    "Beauty and Fashion": "1.231542",
+    "Career and Education": "1.087382",
+    "Professional Services": "0.798546",
+    "People and Society": "0.74706",
+    "Finance": "0.353193",
+    "Digital Native": "0.201825",
+    "Real Estate": "0.196676",
+    "Autos and Vehicles": "0.150854",
+    "Art, Entertainment & Recreation": "0.105031",
+    "Gaming": "0.041704",
+    "Food and Drink": "0.015446"
+   },
+   "meta": {
+    "dateRange": [
+     {
+      "startTime": "2026-11-01T00:00:00Z",
+      "endTime": "2026-12-01T00:00:00Z"
+     }
+    ],
+    "confidenceInfo": {
+     "level": null,
+     "annotations": []
+    },
+    "normalization": "PERCENTAGE",
+    "lastUpdated": "2026-12-10T01:30:00Z",
+    "units": [
+     {
+      "name": "*",
+      "value": "requests"
+     }
+    ]
+   }
+  }
+ }
+}

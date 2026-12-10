@@ -1,0 +1,19 @@
+{
+ "path": "agent_readiness/summary/FEATURE",
+ "params": {},
+ "status": 400,
+ "body": {
+  "errors": [
+   {
+    "code": 2001,
+    "message": "Invalid option: expected one of \"check\"|\"\"",
+    "path": [
+     "params",
+     "dimension"
+    ]
+   }
+  ],
+  "success": false,
+  "result": {}
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "path": "bots/summary/BOT_CATEGORY",
+ "params": {
+  "dateStart": "2026-01-01T00:00:00Z",
+  "dateEnd": "2026-12-10T00:00:00Z"
+ },
+ "status": 200,
+ "body": {
+  "success": true,
+  "errors": [],
+  "result": {
+   "summary_0": {
+    "SEARCH_ENGINE_CRAWLER": "34.403271",
+    "AI_CRAWLER": "19.883081",
+    "SEARCH_ENGINE_OPTIMIZATION": "12.052121",
+    "MONITORING_AND_ANALYTICS": "9.020981",
+    "ADVERTISING_AND_MARKETING": "8.426156",
+    "PAGE_PREVIEW": "8.413724",
+    "AI_ASSISTANT": "4.761974",
+    "ACADEMIC_RESEARCH": "1.730703",
+    "SECURITY": "1.147603",
+    "other": "0.160385"
+   },
+   "meta": {
+    "dateRange": [
+     {
+      "startTime": "2025-12-29T00:00:00Z",
+      "endTime": "2026-12-07T00:00:00Z"
+     }
+    ],
+    "confidenceInfo": {
+     "level": null,
+     "annotations": []
+    },
+    "normalization": "PERCENTAGE",
+    "lastUpdated": "2026-12-10T01:30:00Z",
+    "units": [
+     {
+      "name": "*",
+      "value": "requests"
+     }
+    ]
+   }
+  }
+ }
+}
