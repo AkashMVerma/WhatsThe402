@@ -1,0 +1,85 @@
+{
+ "ranAt": "2026-12-10T10:25:42.307232Z",
+ "window": "x402scan last 30 days",
+ "userAgent": "WhatsThe402-research/1.0 (+https://akashmverma.github.io/WhatsThe402/; one unpaid request per x402 seller)",
+ "sellersFetched": 491,
+ "x402scanTotals30d": {
+  "total_sellers": 12642,
+  "total_transactions": 8615446,
+  "total_amount": 2152845099185,
+  "unique_buyers": 93905,
+  "latest_block_timestamp": "2026-12-10T08:55:39.000Z",
+  "new_sellers": 7344
+ },
+ "x402scanBazaarTotals30d": {
+  "total_origins": 103,
+  "total_transactions": 157431,
+  "total_amount": 10286008123,
+  "unique_buyers": 2032,
+  "latest_block_timestamp": "2026-12-10T08:55:14.000Z"
+ },
+ "cloudflareRanges": 22,
+ "all": {
+  "sellers": 400,
+  "tx30d": 7661042,
+  "usd30d": 401213484278
+ },
+ "onCloudflare": {
+  "sellers": 222,
+  "tx30d": 1023570,
+  "usd30d": 34854683577
+ },
+ "probed": {
+  "sellers": 400,
+  "tx30d": 7661042,
+  "usd30d": 401213484278
+ },
+ "probedOnCloudflare": {
+  "sellers": 222,
+  "tx30d": 1023570,
+  "usd30d": 34854683577
+ },
+ "served402": {
+  "sellers": 349,
+  "tx30d": 7341871,
+  "usd30d": 362381172282
+ },
+ "served402OnCloudflare": {
+  "sellers": 193,
+  "tx30d": 737528,
+  "usd30d": 31928643449
+ },
+ "valid402OnCloudflare": {
+  "sellers": 193,
+  "tx30d": 737528,
+  "usd30d": 31928643449
+ },
+ "payToMatch": {
+  "sellers": 342,
+  "tx30d": 7339908,
+  "usd30d": 362190863882
+ },
+ "payToMatchOnCloudflare": {
+  "sellers": 190,
+  "tx30d": 736881,
+  "usd30d": 31921197049
+ },
+ "statusCounts": {
+  "402": 349,
+  "400": 9,
+  "500": 1,
+  "404": 13,
+  "307": 2,
+  "200": 3,
+  "502": 3,
+  "525": 2,
+  "405": 3,
+  "503": 6,
+  "410": 3,
+  "-1": 3,
+  "422": 1,
+  "530": 1,
+  "429": 1
+ },
+ "skips": {}
+}
