@@ -4,7 +4,7 @@ name: Explore x402 sellers on Cloudflare
 on:
   push:
     branches: [explore/x402]
-    paths: [explore/x402_sellers.py, .github/workflows/explore-sellers.yml]
+    paths: [explore/x402_seller_ranks.py]
 
 permissions:
   contents: write
@@ -18,8 +18,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check sellers
-        run: python3 explore/x402_sellers.py
+      - name: Radar ranks for seller domains
+        env:
+          CF_RADAR_TOKEN: ${{ secrets.CF_RADAR_TOKEN }}
+        run: python3 explore/x402_seller_ranks.py
       - name: Commit results to this branch
         run: |
           git config user.name "github-actions[bot]"
