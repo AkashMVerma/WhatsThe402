@@ -1,99 +1,99 @@
 {
- "verifiedAt": "2026-12-13T22:05:53Z",
- "pull": "radar-2026-12-13.json.gz",
- "pulledAt": "2026-12-13T21:49:06Z",
+ "verifiedAt": "2026-12-15T02:19:26Z",
+ "pull": "radar-2026-12-15.json.gz",
+ "pulledAt": "2026-12-15T01:59:01Z",
  "recompute": {
-  "checked": 3696,
+  "checked": 3682,
   "mismatches": 0,
   "examples": []
  },
  "sanity": {
-  "checked": 556,
+  "checked": 553,
   "failures": 0,
   "examples": []
  },
  "crossChecks": {
   "industries_403_snapshot": {
    "n": 71,
-   "medianAbsDiffPP": 0.224,
-   "p90AbsDiffPP": 0.864,
+   "medianAbsDiffPP": 0.223,
+   "p90AbsDiffPP": 0.862,
    "within1pp": 64,
    "largest": [
     {
      "what": "Farming",
-     "direct": 39.333,
-     "implied": 25.194,
-     "diff": -14.139
+     "direct": 39.322,
+     "implied": 25.189,
+     "diff": -14.133
     },
     {
      "what": "Translation and Localization",
-     "direct": 2.951,
+     "direct": 2.948,
      "implied": 0.0,
-     "diff": -2.951
+     "diff": -2.948
     },
     {
      "what": "Gambling & Casinos",
-     "direct": 33.605,
-     "implied": 31.715,
-     "diff": -1.89
+     "direct": 33.591,
+     "implied": 31.703,
+     "diff": -1.889
     },
     {
      "what": "Market Research",
-     "direct": 69.176,
-     "implied": 70.818,
-     "diff": 1.643
+     "direct": 69.181,
+     "implied": 70.822,
+     "diff": 1.641
     },
     {
      "what": "US Federal Government",
-     "direct": 18.564,
-     "implied": 17.396,
-     "diff": -1.168
+     "direct": 18.562,
+     "implied": 17.395,
+     "diff": -1.167
     }
    ],
-   "populationFactor": 1.3637,
-   "coveredPopulationRate": 20.405,
-   "overallRate": 27.8272
+   "populationFactor": 1.364,
+   "coveredPopulationRate": 20.3909,
+   "overallRate": 27.8126
   },
   "agents_403_snapshot": {
    "n": 8,
    "medianAbsDiffPP": 1.337,
-   "p90AbsDiffPP": 1.686,
+   "p90AbsDiffPP": 1.684,
    "within1pp": 3,
    "largest": [
     {
      "what": "Meta-ExternalFetcher",
-     "direct": 33.73,
-     "implied": 31.859,
-     "diff": -1.871
+     "direct": 33.72,
+     "implied": 31.848,
+     "diff": -1.873
     },
     {
      "what": "TikTokSpider",
      "direct": 21.591,
-     "implied": 23.277,
-     "diff": 1.686
+     "implied": 23.275,
+     "diff": 1.684
     },
     {
      "what": "Perplexity-User",
-     "direct": 41.367,
-     "implied": 39.928,
-     "diff": -1.44
+     "direct": 41.366,
+     "implied": 39.922,
+     "diff": -1.444
     },
     {
      "what": "MistralAI-User",
-     "direct": 42.493,
-     "implied": 41.088,
-     "diff": -1.405
+     "direct": 42.46,
+     "implied": 41.057,
+     "diff": -1.403
     },
     {
      "what": "Claude-User",
-     "direct": 40.422,
-     "implied": 41.691,
-     "diff": 1.269
+     "direct": 40.349,
+     "implied": 41.62,
+     "diff": 1.272
     }
    ],
    "populationFactor": 0.9804,
-   "coveredPopulationRate": 28.3844,
-   "overallRate": 27.8272
+   "coveredPopulationRate": 28.3685,
+   "overallRate": 27.8126
   },
   "industries_403_monthly": {
    "months": 23,
@@ -158,44 +158,44 @@
   },
   "industries_402_snapshot": {
    "n": 71,
-   "medianAbsDiffPP": 0.004,
-   "p90AbsDiffPP": 0.034,
+   "medianAbsDiffPP": 0.003,
+   "p90AbsDiffPP": 0.033,
    "within1pp": 71,
    "largest": [
     {
      "what": "Print & Digital Media",
-     "direct": 18.325,
-     "implied": 18.691,
-     "diff": 0.366
+     "direct": 18.322,
+     "implied": 18.687,
+     "diff": 0.365
     },
     {
      "what": "Gaming",
-     "direct": 12.609,
-     "implied": 12.807,
+     "direct": 12.602,
+     "implied": 12.8,
      "diff": 0.198
     },
     {
      "what": "US Federal Government",
-     "direct": 1.679,
-     "implied": 1.574,
+     "direct": 1.677,
+     "implied": 1.572,
      "diff": -0.105
     },
     {
      "what": "Marketing and Advertising",
-     "direct": 3.722,
-     "implied": 3.639,
+     "direct": 3.719,
+     "implied": 3.637,
      "diff": -0.082
     },
     {
      "what": "Accounting",
-     "direct": 1.886,
-     "implied": 1.813,
+     "direct": 1.884,
+     "implied": 1.81,
      "diff": -0.073
     }
    ],
-   "populationFactor": 0.5738,
-   "coveredPopulationRate": 0.9536,
-   "overallRate": 0.5472
+   "populationFactor": 0.5739,
+   "coveredPopulationRate": 0.953,
+   "overallRate": 0.547
   },
   "agents_402_snapshot": {
    "n": 8,
@@ -205,7 +205,7 @@
    "largest": [
     {
      "what": "ChatGPT-User",
-     "direct": 1.149,
+     "direct": 1.148,
      "implied": 1.219,
      "diff": 0.07
     },
@@ -235,8 +235,8 @@
     }
    ],
    "populationFactor": 0.9513,
-   "coveredPopulationRate": 0.5752,
-   "overallRate": 0.5472
+   "coveredPopulationRate": 0.575,
+   "overallRate": 0.547
   },
   "industries_402_monthly": {
    "months": 23,
@@ -381,14 +381,14 @@
   }
  },
  "pullStats": {
-  "avgResponseSeconds": 4.6,
+  "avgResponseSeconds": 5.79,
   "industryTrendsComplete": true,
-  "rateLimitPauses": 2,
-  "requests": 1125,
-  "seconds": 1006
+  "rateLimitPauses": 1,
+  "requests": 1128,
+  "seconds": 1225
  },
  "liveCheck": {
-  "checkedAt": "2026-12-13T22:06:25Z",
+  "checkedAt": "2026-12-15T02:20:01Z",
   "results": [
    {
     "window": "month 2026-11",
@@ -409,18 +409,18 @@
    {
     "window": "year to date",
     "code": "403",
-    "published": 27.8272,
-    "requeriedDirect": 27.8272,
-    "independentRoute": 26.6191,
-    "diffPP": -1.2081
+    "published": 27.8126,
+    "requeriedDirect": 27.8126,
+    "independentRoute": 26.6052,
+    "diffPP": -1.2074
    },
    {
     "window": "year to date",
     "code": "402",
-    "published": 0.5472,
-    "requeriedDirect": 0.5472,
-    "independentRoute": 0.5234,
-    "diffPP": -0.0238
+    "published": 0.547,
+    "requeriedDirect": 0.547,
+    "independentRoute": 0.5232,
+    "diffPP": -0.0237
    }
   ],
   "errors": []
